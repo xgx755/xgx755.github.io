@@ -1,0 +1,8 @@
+USAspending award ID,USAspending award page,Recipient (as published),Federal fiscal year,"Award obligation in the FY, current dollars",Share of the award placed in this district (0 to 1),"Dollars placed in this district, current dollars","How the location was matched (ZIP code, county or district)",Place-of-performance ZIP code,Place-of-performance county FIPS,Federal assistance type code,"Type (competitive, formula, other or contracts)",Source,Data as of (YYYY-MM-DD)
+ASST_NON_P21AP11945_014,https://www.usaspending.gov/award/ASST_NON_P21AP11945_014,SHAW UNIVERSITY,2021,499890.0,1.0,499890.0,district,,37063,04,competitive,USAspending.gov,2026-12-06
+ASST_NON_P21AP11943_014,https://www.usaspending.gov/award/ASST_NON_P21AP11943_014,SAINT AUGUSTINE'S UNIVERSITY,2021,499379.0,1.0,499379.0,district,,37063,04,competitive,USAspending.gov,2026-12-06
+ASST_NON_P22AP01364_014,https://www.usaspending.gov/award/ASST_NON_P22AP01364_014,SHAW UNIVERSITY,2022,500000.0,1.0,500000.0,district,,37063,04,competitive,USAspending.gov,2026-12-06
+ASST_NON_P22AP01432_014,https://www.usaspending.gov/award/ASST_NON_P22AP01432_014,SAINT AUGUSTINE'S UNIVERSITY,2022,500000.0,1.0,500000.0,district,,37063,04,competitive,USAspending.gov,2026-12-06
+ASST_NON_P23AP01021_014,https://www.usaspending.gov/award/ASST_NON_P23AP01021_014,SAINT AUGUSTINE'S UNIVERSITY,2023,749980.0,1.0,749980.0,district,,37063,04,competitive,USAspending.gov,2026-12-06
+ASST_NON_P21AP11945_014,https://www.usaspending.gov/award/ASST_NON_P21AP11945_014,SHAW UNIVERSITY,2025,0.0,1.0,0.0,district,,37063,04,competitive,USAspending.gov,2026-12-06
+ASST_NON_P22AP01364_014,https://www.usaspending.gov/award/ASST_NON_P22AP01364_014,SHAW UNIVERSITY,2025,0.0,1.0,0.0,district,,37063,04,competitive,USAspending.gov,2026-12-06

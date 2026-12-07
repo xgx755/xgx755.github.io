@@ -1,0 +1,14 @@
+﻿"Change (now included, no longer included, divided)",County FIPS code,County,Share of county's 2020 residents in this district (0 to 1),Source,Data as of (YYYY-MM-DD)
+Now included,37013,Beaufort,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Now included,37031,Carteret,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Now included,37049,Craven,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Now included,37055,Dare,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Now included,37095,Hyde,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Now included,37133,Onslow,0.023722235257312686,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Now included,37137,Pamlico,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+No longer included,37079,Greene,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+No longer included,37107,Lenoir,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+No longer included,37191,Wayne,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+No longer included,37195,Wilson,1,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Split with other districts,37077,Granville,0.17736752360965372,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06
+Split with other districts,37133,Onslow,0.023722235257312686,"Census Bureau, 119th and 120th Congress block equivalency files",2026-12-06

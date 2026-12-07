@@ -1,0 +1,7 @@
+USAspending award ID,USAspending award page,Recipient (as published),Federal fiscal year,"Award obligation in the FY, current dollars",Share of the award placed in this district (0 to 1),"Dollars placed in this district, current dollars","How the location was matched (ZIP code, county or district)",Place-of-performance ZIP code,Place-of-performance county FIPS,Federal assistance type code,"Type (competitive, formula, other or contracts)",Source,Data as of (YYYY-MM-DD)
+ASST_AGG_88331_418,https://www.usaspending.gov/award/ASST_AGG_88331_418,MULTIPLE RECIPIENTS,2017,6000.0,0.134794,808.77,county,,37183,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_113258_418,https://www.usaspending.gov/award/ASST_AGG_113258_418,MULTIPLE RECIPIENTS,2019,60000.0,0.134794,8087.66,county,,37183,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_114077_418,https://www.usaspending.gov/award/ASST_AGG_114077_418,MULTIPLE RECIPIENTS,2019,55500.0,0.134794,7481.08,county,,37183,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_115172_418,https://www.usaspending.gov/award/ASST_AGG_115172_418,MULTIPLE RECIPIENTS,2020,6000.0,0.134794,808.77,county,,37183,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_115014_418,https://www.usaspending.gov/award/ASST_AGG_115014_418,MULTIPLE RECIPIENTS,2020,6000.0,0.134794,808.77,county,,37183,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_118414_418,https://www.usaspending.gov/award/ASST_AGG_118414_418,MULTIPLE RECIPIENTS,2022,6000.0,0.134794,808.77,county,,37183,04,competitive,USAspending.gov,2026-12-06

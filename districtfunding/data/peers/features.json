@@ -1,0 +1,3994 @@
+{
+ "schema_version": "1.0.0",
+ "build_id": "peers-acs2024-edadab9660aa",
+ "lines": "cd120",
+ "allocation": "ACS block-group estimates allocated to 120th-Congress districts by 2020 block population (decisions log D-04)",
+ "caveats": [
+  "POP_ESTIMATE"
+ ],
+ "columns": [
+  {
+   "id": "rurality",
+   "label": "Rural share of residents",
+   "unit": "share (0-1)",
+   "year": "2020",
+   "definition": "1 - (2020 population in Census-urban blocks / 2020 population), over the district's 2020 blocks",
+   "source": "2020 Census urban areas, block list (2020_UA_BLOCKS.txt); 2020 Census block population (PL 94-171 P1)",
+   "source_ids": [
+    "census_ua2020",
+    "census_pl94171"
+   ],
+   "national_mean": 0.201546,
+   "national_sd": 0.1941
+  },
+  {
+   "id": "population",
+   "label": "Residents",
+   "unit": "persons",
+   "year": "2020-2024",
+   "definition": "Total population, block groups allocated to the district by 2020 block population",
+   "source": "ACS 2020-2024 5-year estimates, block groups, table B01003",
+   "source_ids": [
+    "acs5"
+   ],
+   "national_mean": 768376.381609,
+   "national_sd": 43377.133091
+  },
+  {
+   "id": "income",
+   "label": "Median household income",
+   "unit": "2024 dollars",
+   "year": "2020-2024",
+   "definition": "Median of the district's household income distribution (B19001, 16 brackets, block groups allocated), by linear interpolation within the median bracket",
+   "source": "ACS 2020-2024 5-year estimates, block groups, table B19001",
+   "source_ids": [
+    "acs5"
+   ],
+   "national_mean": 84308.894253,
+   "national_sd": 21998.394661
+  },
+  {
+   "id": "age",
+   "label": "Share of residents aged 65 and over",
+   "unit": "share (0-1)",
+   "year": "2020-2024",
+   "definition": "Residents 65+ (B01001 cells 20-25, 44-49) / total residents (B01001 cell 1)",
+   "source": "ACS 2020-2024 5-year estimates, block groups, table B01001",
+   "source_ids": [
+    "acs5"
+   ],
+   "national_mean": 0.172259,
+   "national_sd": 0.033758
+  },
+  {
+   "id": "military",
+   "label": "Armed Forces share of residents 16 and over",
+   "unit": "share (0-1)",
+   "year": "2020-2024",
+   "definition": "Residents 16+ in the Armed Forces (B23025 cell 6) / residents 16+ (B23025 cell 1)",
+   "source": "ACS 2020-2024 5-year estimates, block groups, table B23025",
+   "source_ids": [
+    "acs5"
+   ],
+   "national_mean": 0.004813,
+   "national_sd": 0.009763
+  }
+ ],
+ "rows": [
+  {
+   "slug": "ak-00",
+   "geoid": "0200",
+   "rurality": 0.351005,
+   "population": 735706,
+   "income": 93672,
+   "age": 0.138226,
+   "military": 0.040945
+  },
+  {
+   "slug": "al-01",
+   "geoid": "0101",
+   "rurality": 0.316751,
+   "population": 730946,
+   "income": 64392,
+   "age": 0.191133,
+   "military": 0.003011
+  },
+  {
+   "slug": "al-02",
+   "geoid": "0102",
+   "rurality": 0.436666,
+   "population": 715044,
+   "income": 56743,
+   "age": 0.17649,
+   "military": 0.014173
+  },
+  {
+   "slug": "al-03",
+   "geoid": "0103",
+   "rurality": 0.511054,
+   "population": 726248,
+   "income": 60353,
+   "age": 0.180885,
+   "military": 0.00311
+  },
+  {
+   "slug": "al-04",
+   "geoid": "0104",
+   "rurality": 0.667542,
+   "population": 726354,
+   "income": 61385,
+   "age": 0.187908,
+   "military": 0.000797
+  },
+  {
+   "slug": "al-05",
+   "geoid": "0105",
+   "rurality": 0.357062,
+   "population": 745876,
+   "income": 77932,
+   "age": 0.167056,
+   "military": 0.001514
+  },
+  {
+   "slug": "al-06",
+   "geoid": "0106",
+   "rurality": 0.309846,
+   "population": 722213,
+   "income": 83364,
+   "age": 0.16716,
+   "military": 0.004035
+  },
+  {
+   "slug": "al-07",
+   "geoid": "0107",
+   "rurality": 0.359473,
+   "population": 720087,
+   "income": 51801,
+   "age": 0.173825,
+   "military": 0.001325
+  },
+  {
+   "slug": "ar-01",
+   "geoid": "0501",
+   "rurality": 0.592934,
+   "population": 752547,
+   "income": 53346,
+   "age": 0.1893,
+   "military": 0.003506
+  },
+  {
+   "slug": "ar-02",
+   "geoid": "0502",
+   "rurality": 0.309103,
+   "population": 761854,
+   "income": 65506,
+   "age": 0.173461,
+   "military": 0.004758
+  },
+  {
+   "slug": "ar-03",
+   "geoid": "0503",
+   "rurality": 0.281651,
+   "population": 786683,
+   "income": 74552,
+   "age": 0.145598,
+   "military": 0.00168
+  },
+  {
+   "slug": "ar-04",
+   "geoid": "0504",
+   "rurality": 0.597341,
+   "population": 748308,
+   "income": 52648,
+   "age": 0.196215,
+   "military": 0.00072
+  },
+  {
+   "slug": "az-01",
+   "geoid": "0401",
+   "rurality": 0.022659,
+   "population": 804521,
+   "income": 99969,
+   "age": 0.214433,
+   "military": 0.000479
+  },
+  {
+   "slug": "az-02",
+   "geoid": "0402",
+   "rurality": 0.43113,
+   "population": 826124,
+   "income": 68420,
+   "age": 0.233323,
+   "military": 0.001382
+  },
+  {
+   "slug": "az-03",
+   "geoid": "0403",
+   "rurality": 0.000922,
+   "population": 815866,
+   "income": 68625,
+   "age": 0.08664,
+   "military": 0.000714
+  },
+  {
+   "slug": "az-04",
+   "geoid": "0404",
+   "rurality": 0.000977,
+   "population": 804955,
+   "income": 83002,
+   "age": 0.153398,
+   "military": 0.000967
+  },
+  {
+   "slug": "az-05",
+   "geoid": "0405",
+   "rurality": 0.010501,
+   "population": 839433,
+   "income": 109744,
+   "age": 0.164627,
+   "military": 0.000715
+  },
+  {
+   "slug": "az-06",
+   "geoid": "0406",
+   "rurality": 0.17054,
+   "population": 813353,
+   "income": 77631,
+   "age": 0.261524,
+   "military": 0.014328
+  },
+  {
+   "slug": "az-07",
+   "geoid": "0407",
+   "rurality": 0.149179,
+   "population": 809226,
+   "income": 59983,
+   "age": 0.148375,
+   "military": 0.005325
+  },
+  {
+   "slug": "az-08",
+   "geoid": "0408",
+   "rurality": 0.017995,
+   "population": 802796,
+   "income": 83390,
+   "age": 0.229949,
+   "military": 0.001206
+  },
+  {
+   "slug": "az-09",
+   "geoid": "0409",
+   "rurality": 0.160433,
+   "population": 862563,
+   "income": 79266,
+   "age": 0.211626,
+   "military": 0.011323
+  },
+  {
+   "slug": "ca-01",
+   "geoid": "0601",
+   "rurality": 0.278941,
+   "population": 754261,
+   "income": 78162,
+   "age": 0.203075,
+   "military": 0.000853
+  },
+  {
+   "slug": "ca-02",
+   "geoid": "0602",
+   "rurality": 0.306172,
+   "population": 755621,
+   "income": 87223,
+   "age": 0.234356,
+   "military": 0.001766
+  },
+  {
+   "slug": "ca-03",
+   "geoid": "0603",
+   "rurality": 0.159338,
+   "population": 767694,
+   "income": 93471,
+   "age": 0.195702,
+   "military": 0.001699
+  },
+  {
+   "slug": "ca-04",
+   "geoid": "0604",
+   "rurality": 0.150331,
+   "population": 767088,
+   "income": 95694,
+   "age": 0.179411,
+   "military": 0.006788
+  },
+  {
+   "slug": "ca-05",
+   "geoid": "0605",
+   "rurality": 0.289681,
+   "population": 783463,
+   "income": 90920,
+   "age": 0.193373,
+   "military": 0.001806
+  },
+  {
+   "slug": "ca-06",
+   "geoid": "0606",
+   "rurality": 0.000759,
+   "population": 764431,
+   "income": 95545,
+   "age": 0.149196,
+   "military": 0.001937
+  },
+  {
+   "slug": "ca-07",
+   "geoid": "0607",
+   "rurality": 0.132132,
+   "population": 767214,
+   "income": 101270,
+   "age": 0.17202,
+   "military": 0.001622
+  },
+  {
+   "slug": "ca-08",
+   "geoid": "0608",
+   "rurality": 0.037379,
+   "population": 762580,
+   "income": 101930,
+   "age": 0.171157,
+   "military": 0.008634
+  },
+  {
+   "slug": "ca-09",
+   "geoid": "0609",
+   "rurality": 0.031224,
+   "population": 777492,
+   "income": 98152,
+   "age": 0.136332,
+   "military": 0.001205
+  },
+  {
+   "slug": "ca-10",
+   "geoid": "0610",
+   "rurality": 0.013468,
+   "population": 755481,
+   "income": 146876,
+   "age": 0.181239,
+   "military": 0.000545
+  },
+  {
+   "slug": "ca-11",
+   "geoid": "0611",
+   "rurality": 0.0,
+   "population": 719568,
+   "income": 142545,
+   "age": 0.174939,
+   "military": 0.000796
+  },
+  {
+   "slug": "ca-12",
+   "geoid": "0612",
+   "rurality": 0.000103,
+   "population": 748335,
+   "income": 109681,
+   "age": 0.157175,
+   "military": 0.00184
+  },
+  {
+   "slug": "ca-13",
+   "geoid": "0613",
+   "rurality": 0.112194,
+   "population": 768446,
+   "income": 68090,
+   "age": 0.111098,
+   "military": 0.000673
+  },
+  {
+   "slug": "ca-14",
+   "geoid": "0614",
+   "rurality": 0.009002,
+   "population": 741191,
+   "income": 149981,
+   "age": 0.14976,
+   "military": 0.002064
+  },
+  {
+   "slug": "ca-15",
+   "geoid": "0615",
+   "rurality": 0.000219,
+   "population": 737827,
+   "income": 149789,
+   "age": 0.172754,
+   "military": 0.000946
+  },
+  {
+   "slug": "ca-16",
+   "geoid": "0616",
+   "rurality": 0.025105,
+   "population": 747438,
+   "income": 173677,
+   "age": 0.171915,
+   "military": 0.000752
+  },
+  {
+   "slug": "ca-17",
+   "geoid": "0617",
+   "rurality": 0.002726,
+   "population": 748456,
+   "income": 181008,
+   "age": 0.131554,
+   "military": 0.000813
+  },
+  {
+   "slug": "ca-18",
+   "geoid": "0618",
+   "rurality": 0.081183,
+   "population": 762195,
+   "income": 102343,
+   "age": 0.123895,
+   "military": 0.00216
+  },
+  {
+   "slug": "ca-19",
+   "geoid": "0619",
+   "rurality": 0.136165,
+   "population": 744973,
+   "income": 126542,
+   "age": 0.197846,
+   "military": 0.009278
+  },
+  {
+   "slug": "ca-20",
+   "geoid": "0620",
+   "rurality": 0.191371,
+   "population": 779605,
+   "income": 87973,
+   "age": 0.142423,
+   "military": 0.013355
+  },
+  {
+   "slug": "ca-21",
+   "geoid": "0621",
+   "rurality": 0.064632,
+   "population": 757952,
+   "income": 63618,
+   "age": 0.119546,
+   "military": 0.001322
+  },
+  {
+   "slug": "ca-22",
+   "geoid": "0622",
+   "rurality": 0.144542,
+   "population": 776249,
+   "income": 59556,
+   "age": 0.095387,
+   "military": 0.001072
+  },
+  {
+   "slug": "ca-23",
+   "geoid": "0623",
+   "rurality": 0.202504,
+   "population": 775893,
+   "income": 74153,
+   "age": 0.146107,
+   "military": 0.009705
+  },
+  {
+   "slug": "ca-24",
+   "geoid": "0624",
+   "rurality": 0.067856,
+   "population": 758067,
+   "income": 98276,
+   "age": 0.186534,
+   "military": 0.00497
+  },
+  {
+   "slug": "ca-25",
+   "geoid": "0625",
+   "rurality": 0.102188,
+   "population": 773745,
+   "income": 71591,
+   "age": 0.192902,
+   "military": 0.013064
+  },
+  {
+   "slug": "ca-26",
+   "geoid": "0626",
+   "rurality": 0.047452,
+   "population": 751911,
+   "income": 117525,
+   "age": 0.170954,
+   "military": 0.006433
+  },
+  {
+   "slug": "ca-27",
+   "geoid": "0627",
+   "rurality": 0.040623,
+   "population": 743239,
+   "income": 97049,
+   "age": 0.131751,
+   "military": 0.000939
+  },
+  {
+   "slug": "ca-28",
+   "geoid": "0628",
+   "rurality": 0.005748,
+   "population": 746427,
+   "income": 105808,
+   "age": 0.195325,
+   "military": 0.000477
+  },
+  {
+   "slug": "ca-29",
+   "geoid": "0629",
+   "rurality": 0.000326,
+   "population": 738300,
+   "income": 77273,
+   "age": 0.129426,
+   "military": 0.00016
+  },
+  {
+   "slug": "ca-30",
+   "geoid": "0630",
+   "rurality": 0.019747,
+   "population": 742697,
+   "income": 91473,
+   "age": 0.166393,
+   "military": 0.000113
+  },
+  {
+   "slug": "ca-31",
+   "geoid": "0631",
+   "rurality": 0.001582,
+   "population": 738742,
+   "income": 98715,
+   "age": 0.162274,
+   "military": 0.000615
+  },
+  {
+   "slug": "ca-32",
+   "geoid": "0632",
+   "rurality": 0.016075,
+   "population": 762832,
+   "income": 115198,
+   "age": 0.179705,
+   "military": 0.000584
+  },
+  {
+   "slug": "ca-33",
+   "geoid": "0633",
+   "rurality": 0.006285,
+   "population": 759009,
+   "income": 88455,
+   "age": 0.109169,
+   "military": 0.001525
+  },
+  {
+   "slug": "ca-34",
+   "geoid": "0634",
+   "rurality": 0.0,
+   "population": 748618,
+   "income": 63695,
+   "age": 0.135434,
+   "military": 0.000363
+  },
+  {
+   "slug": "ca-35",
+   "geoid": "0635",
+   "rurality": 0.005273,
+   "population": 773387,
+   "income": 97737,
+   "age": 0.113437,
+   "military": 0.000909
+  },
+  {
+   "slug": "ca-36",
+   "geoid": "0636",
+   "rurality": 3.2e-05,
+   "population": 738697,
+   "income": 130044,
+   "age": 0.177806,
+   "military": 0.001468
+  },
+  {
+   "slug": "ca-37",
+   "geoid": "0637",
+   "rurality": 0.0,
+   "population": 744340,
+   "income": 70361,
+   "age": 0.123616,
+   "military": 0.000316
+  },
+  {
+   "slug": "ca-38",
+   "geoid": "0638",
+   "rurality": 0.002185,
+   "population": 737169,
+   "income": 92414,
+   "age": 0.171219,
+   "military": 0.00073
+  },
+  {
+   "slug": "ca-39",
+   "geoid": "0639",
+   "rurality": 0.014381,
+   "population": 767236,
+   "income": 92231,
+   "age": 0.109517,
+   "military": 0.001448
+  },
+  {
+   "slug": "ca-40",
+   "geoid": "0640",
+   "rurality": 0.042918,
+   "population": 779212,
+   "income": 122830,
+   "age": 0.159058,
+   "military": 0.003722
+  },
+  {
+   "slug": "ca-41",
+   "geoid": "0641",
+   "rurality": 0.000561,
+   "population": 742905,
+   "income": 100269,
+   "age": 0.152689,
+   "military": 0.000578
+  },
+  {
+   "slug": "ca-42",
+   "geoid": "0642",
+   "rurality": 0.000704,
+   "population": 748177,
+   "income": 105203,
+   "age": 0.167439,
+   "military": 0.001023
+  },
+  {
+   "slug": "ca-43",
+   "geoid": "0643",
+   "rurality": 0.0,
+   "population": 730963,
+   "income": 75781,
+   "age": 0.122604,
+   "military": 0.000846
+  },
+  {
+   "slug": "ca-44",
+   "geoid": "0644",
+   "rurality": 0.0,
+   "population": 742666,
+   "income": 78423,
+   "age": 0.133331,
+   "military": 0.001439
+  },
+  {
+   "slug": "ca-45",
+   "geoid": "0645",
+   "rurality": 0.0,
+   "population": 740696,
+   "income": 102874,
+   "age": 0.171333,
+   "military": 0.000881
+  },
+  {
+   "slug": "ca-46",
+   "geoid": "0646",
+   "rurality": 0.0,
+   "population": 756075,
+   "income": 92067,
+   "age": 0.122139,
+   "military": 0.000789
+  },
+  {
+   "slug": "ca-47",
+   "geoid": "0647",
+   "rurality": 0.003295,
+   "population": 757660,
+   "income": 132174,
+   "age": 0.166477,
+   "military": 0.001439
+  },
+  {
+   "slug": "ca-48",
+   "geoid": "0648",
+   "rurality": 0.085535,
+   "population": 772185,
+   "income": 95789,
+   "age": 0.169408,
+   "military": 0.00806
+  },
+  {
+   "slug": "ca-49",
+   "geoid": "0649",
+   "rurality": 0.041358,
+   "population": 750402,
+   "income": 135559,
+   "age": 0.164402,
+   "military": 0.049014
+  },
+  {
+   "slug": "ca-50",
+   "geoid": "0650",
+   "rurality": 0.037169,
+   "population": 752511,
+   "income": 120581,
+   "age": 0.170724,
+   "military": 0.031118
+  },
+  {
+   "slug": "ca-51",
+   "geoid": "0651",
+   "rurality": 0.034287,
+   "population": 770481,
+   "income": 98783,
+   "age": 0.152399,
+   "military": 0.022927
+  },
+  {
+   "slug": "ca-52",
+   "geoid": "0652",
+   "rurality": 0.037726,
+   "population": 755579,
+   "income": 87738,
+   "age": 0.136015,
+   "military": 0.033649
+  },
+  {
+   "slug": "co-01",
+   "geoid": "0801",
+   "rurality": 0.000144,
+   "population": 724856,
+   "income": 94803,
+   "age": 0.124515,
+   "military": 0.001904
+  },
+  {
+   "slug": "co-02",
+   "geoid": "0802",
+   "rurality": 0.160547,
+   "population": 725003,
+   "income": 100829,
+   "age": 0.163076,
+   "military": 0.001166
+  },
+  {
+   "slug": "co-03",
+   "geoid": "0803",
+   "rurality": 0.365652,
+   "population": 728597,
+   "income": 71062,
+   "age": 0.212208,
+   "military": 0.001237
+  },
+  {
+   "slug": "co-04",
+   "geoid": "0804",
+   "rurality": 0.266727,
+   "population": 759120,
+   "income": 115991,
+   "age": 0.153135,
+   "military": 0.002408
+  },
+  {
+   "slug": "co-05",
+   "geoid": "0805",
+   "rurality": 0.092571,
+   "population": 735338,
+   "income": 91354,
+   "age": 0.139854,
+   "military": 0.060994
+  },
+  {
+   "slug": "co-06",
+   "geoid": "0806",
+   "rurality": 0.008635,
+   "population": 725836,
+   "income": 100057,
+   "age": 0.147397,
+   "military": 0.004217
+  },
+  {
+   "slug": "co-07",
+   "geoid": "0807",
+   "rurality": 0.155996,
+   "population": 723621,
+   "income": 104161,
+   "age": 0.186095,
+   "military": 0.001196
+  },
+  {
+   "slug": "co-08",
+   "geoid": "0808",
+   "rurality": 0.067561,
+   "population": 739819,
+   "income": 95117,
+   "age": 0.121876,
+   "military": 0.00183
+  },
+  {
+   "slug": "ct-01",
+   "geoid": "0901",
+   "rurality": 0.054112,
+   "population": 721919,
+   "income": 88256,
+   "age": 0.182471,
+   "military": 0.001432
+  },
+  {
+   "slug": "ct-02",
+   "geoid": "0902",
+   "rurality": 0.373014,
+   "population": 722033,
+   "income": 97959,
+   "age": 0.199892,
+   "military": 0.010238
+  },
+  {
+   "slug": "ct-03",
+   "geoid": "0903",
+   "rurality": 0.040751,
+   "population": 724872,
+   "income": 91540,
+   "age": 0.187209,
+   "military": 0.000562
+  },
+  {
+   "slug": "ct-04",
+   "geoid": "0904",
+   "rurality": 0.058465,
+   "population": 728735,
+   "income": 119343,
+   "age": 0.165282,
+   "military": 0.000621
+  },
+  {
+   "slug": "ct-05",
+   "geoid": "0905",
+   "rurality": 0.161123,
+   "population": 726949,
+   "income": 91848,
+   "age": 0.190316,
+   "military": 0.001004
+  },
+  {
+   "slug": "de-00",
+   "geoid": "1000",
+   "rurality": 0.173879,
+   "population": 1021191,
+   "income": 85757,
+   "age": 0.205741,
+   "military": 0.004755
+  },
+  {
+   "slug": "fl-01",
+   "geoid": "1201",
+   "rurality": 0.14201,
+   "population": 793342,
+   "income": 78469,
+   "age": 0.174079,
+   "military": 0.045836
+  },
+  {
+   "slug": "fl-02",
+   "geoid": "1202",
+   "rurality": 0.422622,
+   "population": 792582,
+   "income": 64893,
+   "age": 0.177839,
+   "military": 0.004804
+  },
+  {
+   "slug": "fl-03",
+   "geoid": "1203",
+   "rurality": 0.459422,
+   "population": 798108,
+   "income": 60810,
+   "age": 0.211683,
+   "military": 0.000889
+  },
+  {
+   "slug": "fl-04",
+   "geoid": "1204",
+   "rurality": 0.123481,
+   "population": 796919,
+   "income": 71419,
+   "age": 0.164334,
+   "military": 0.015861
+  },
+  {
+   "slug": "fl-05",
+   "geoid": "1205",
+   "rurality": 0.037552,
+   "population": 818491,
+   "income": 89843,
+   "age": 0.170881,
+   "military": 0.013599
+  },
+  {
+   "slug": "fl-06",
+   "geoid": "1206",
+   "rurality": 0.244429,
+   "population": 816551,
+   "income": 64831,
+   "age": 0.277206,
+   "military": 0.00077
+  },
+  {
+   "slug": "fl-07",
+   "geoid": "1207",
+   "rurality": 0.051114,
+   "population": 789598,
+   "income": 81872,
+   "age": 0.200053,
+   "military": 0.001723
+  },
+  {
+   "slug": "fl-08",
+   "geoid": "1208",
+   "rurality": 0.055977,
+   "population": 793972,
+   "income": 81939,
+   "age": 0.216756,
+   "military": 0.004247
+  },
+  {
+   "slug": "fl-09",
+   "geoid": "1209",
+   "rurality": 0.115709,
+   "population": 820861,
+   "income": 71058,
+   "age": 0.20866,
+   "military": 0.001783
+  },
+  {
+   "slug": "fl-10",
+   "geoid": "1210",
+   "rurality": 0.001292,
+   "population": 793428,
+   "income": 68171,
+   "age": 0.135806,
+   "military": 0.001211
+  },
+  {
+   "slug": "fl-11",
+   "geoid": "1211",
+   "rurality": 0.092523,
+   "population": 813750,
+   "income": 86153,
+   "age": 0.255699,
+   "military": 0.000714
+  },
+  {
+   "slug": "fl-12",
+   "geoid": "1212",
+   "rurality": 0.030602,
+   "population": 808536,
+   "income": 72392,
+   "age": 0.186346,
+   "military": 0.002172
+  },
+  {
+   "slug": "fl-13",
+   "geoid": "1213",
+   "rurality": 0.002399,
+   "population": 774291,
+   "income": 71522,
+   "age": 0.255265,
+   "military": 0.002442
+  },
+  {
+   "slug": "fl-14",
+   "geoid": "1214",
+   "rurality": 0.051739,
+   "population": 815748,
+   "income": 89862,
+   "age": 0.157528,
+   "military": 0.008715
+  },
+  {
+   "slug": "fl-15",
+   "geoid": "1215",
+   "rurality": 0.140911,
+   "population": 818987,
+   "income": 65008,
+   "age": 0.227488,
+   "military": 0.000922
+  },
+  {
+   "slug": "fl-16",
+   "geoid": "1216",
+   "rurality": 0.085444,
+   "population": 807479,
+   "income": 76021,
+   "age": 0.27487,
+   "military": 0.001326
+  },
+  {
+   "slug": "fl-17",
+   "geoid": "1217",
+   "rurality": 0.035685,
+   "population": 817769,
+   "income": 74190,
+   "age": 0.350703,
+   "military": 0.000402
+  },
+  {
+   "slug": "fl-18",
+   "geoid": "1218",
+   "rurality": 0.089552,
+   "population": 844675,
+   "income": 67861,
+   "age": 0.188471,
+   "military": 0.00114
+  },
+  {
+   "slug": "fl-19",
+   "geoid": "1219",
+   "rurality": 0.021298,
+   "population": 817140,
+   "income": 83241,
+   "age": 0.32454,
+   "military": 0.000447
+  },
+  {
+   "slug": "fl-20",
+   "geoid": "1220",
+   "rurality": 0.0,
+   "population": 785863,
+   "income": 66420,
+   "age": 0.181485,
+   "military": 0.000672
+  },
+  {
+   "slug": "fl-21",
+   "geoid": "1221",
+   "rurality": 0.03392,
+   "population": 806332,
+   "income": 83862,
+   "age": 0.268597,
+   "military": 0.000844
+  },
+  {
+   "slug": "fl-22",
+   "geoid": "1222",
+   "rurality": 0.088198,
+   "population": 805564,
+   "income": 98252,
+   "age": 0.184538,
+   "military": 0.000776
+  },
+  {
+   "slug": "fl-23",
+   "geoid": "1223",
+   "rurality": 4.6e-05,
+   "population": 789663,
+   "income": 71685,
+   "age": 0.248804,
+   "military": 0.000313
+  },
+  {
+   "slug": "fl-24",
+   "geoid": "1224",
+   "rurality": 0.0,
+   "population": 807338,
+   "income": 60330,
+   "age": 0.155941,
+   "military": 0.000814
+  },
+  {
+   "slug": "fl-25",
+   "geoid": "1225",
+   "rurality": 0.0,
+   "population": 770931,
+   "income": 81183,
+   "age": 0.250056,
+   "military": 0.000959
+  },
+  {
+   "slug": "fl-26",
+   "geoid": "1226",
+   "rurality": 0.002246,
+   "population": 776876,
+   "income": 78483,
+   "age": 0.169751,
+   "military": 0.001269
+  },
+  {
+   "slug": "fl-27",
+   "geoid": "1227",
+   "rurality": 0.000148,
+   "population": 765758,
+   "income": 78686,
+   "age": 0.182868,
+   "military": 0.001097
+  },
+  {
+   "slug": "fl-28",
+   "geoid": "1228",
+   "rurality": 0.042104,
+   "population": 775527,
+   "income": 79453,
+   "age": 0.165632,
+   "military": 0.003294
+  },
+  {
+   "slug": "ga-01",
+   "geoid": "1301",
+   "rurality": 0.306752,
+   "population": 786996,
+   "income": 69412,
+   "age": 0.161071,
+   "military": 0.029154
+  },
+  {
+   "slug": "ga-02",
+   "geoid": "1302",
+   "rurality": 0.359869,
+   "population": 754696,
+   "income": 52898,
+   "age": 0.16863,
+   "military": 0.021484
+  },
+  {
+   "slug": "ga-03",
+   "geoid": "1303",
+   "rurality": 0.477518,
+   "population": 785814,
+   "income": 79681,
+   "age": 0.167159,
+   "military": 0.003386
+  },
+  {
+   "slug": "ga-04",
+   "geoid": "1304",
+   "rurality": 0.001577,
+   "population": 765578,
+   "income": 71680,
+   "age": 0.127362,
+   "military": 0.00068
+  },
+  {
+   "slug": "ga-05",
+   "geoid": "1305",
+   "rurality": 0.0,
+   "population": 765189,
+   "income": 76041,
+   "age": 0.115984,
+   "military": 0.000639
+  },
+  {
+   "slug": "ga-06",
+   "geoid": "1306",
+   "rurality": 0.016801,
+   "population": 779959,
+   "income": 89684,
+   "age": 0.124456,
+   "military": 0.001691
+  },
+  {
+   "slug": "ga-07",
+   "geoid": "1307",
+   "rurality": 0.130808,
+   "population": 790174,
+   "income": 127048,
+   "age": 0.144903,
+   "military": 0.001253
+  },
+  {
+   "slug": "ga-08",
+   "geoid": "1308",
+   "rurality": 0.511173,
+   "population": 774549,
+   "income": 61509,
+   "age": 0.162657,
+   "military": 0.012323
+  },
+  {
+   "slug": "ga-09",
+   "geoid": "1309",
+   "rurality": 0.36954,
+   "population": 801374,
+   "income": 82806,
+   "age": 0.165495,
+   "military": 0.001091
+  },
+  {
+   "slug": "ga-10",
+   "geoid": "1310",
+   "rurality": 0.507959,
+   "population": 799576,
+   "income": 75936,
+   "age": 0.154453,
+   "military": 0.001989
+  },
+  {
+   "slug": "ga-11",
+   "geoid": "1311",
+   "rurality": 0.167348,
+   "population": 784509,
+   "income": 98315,
+   "age": 0.155194,
+   "military": 0.00138
+  },
+  {
+   "slug": "ga-12",
+   "geoid": "1312",
+   "rurality": 0.437539,
+   "population": 774941,
+   "income": 62076,
+   "age": 0.162052,
+   "military": 0.016975
+  },
+  {
+   "slug": "ga-13",
+   "geoid": "1313",
+   "rurality": 0.031611,
+   "population": 794382,
+   "income": 82317,
+   "age": 0.130194,
+   "military": 0.001551
+  },
+  {
+   "slug": "ga-14",
+   "geoid": "1314",
+   "rurality": 0.312129,
+   "population": 782668,
+   "income": 79984,
+   "age": 0.154267,
+   "military": 0.001563
+  },
+  {
+   "slug": "hi-01",
+   "geoid": "1501",
+   "rurality": 0.005041,
+   "population": 719644,
+   "income": 105012,
+   "age": 0.204101,
+   "military": 0.045118
+  },
+  {
+   "slug": "hi-02",
+   "geoid": "1502",
+   "rurality": 0.273241,
+   "population": 725591,
+   "income": 96225,
+   "age": 0.204898,
+   "military": 0.038097
+  },
+  {
+   "slug": "ia-01",
+   "geoid": "1901",
+   "rurality": 0.378764,
+   "population": 800735,
+   "income": 73824,
+   "age": 0.182525,
+   "military": 0.001514
+  },
+  {
+   "slug": "ia-02",
+   "geoid": "1902",
+   "rurality": 0.395996,
+   "population": 795370,
+   "income": 73813,
+   "age": 0.196003,
+   "military": 0.000381
+  },
+  {
+   "slug": "ia-03",
+   "geoid": "1903",
+   "rurality": 0.223715,
+   "population": 816359,
+   "income": 81127,
+   "age": 0.156784,
+   "military": 0.002235
+  },
+  {
+   "slug": "ia-04",
+   "geoid": "1904",
+   "rurality": 0.475369,
+   "population": 798043,
+   "income": 72519,
+   "age": 0.19061,
+   "military": 0.001097
+  },
+  {
+   "slug": "id-01",
+   "geoid": "1601",
+   "rurality": 0.30458,
+   "population": 986377,
+   "income": 80368,
+   "age": 0.183354,
+   "military": 0.001256
+  },
+  {
+   "slug": "id-02",
+   "geoid": "1602",
+   "rurality": 0.310577,
+   "population": 947885,
+   "income": 75847,
+   "age": 0.155905,
+   "military": 0.005754
+  },
+  {
+   "slug": "il-01",
+   "geoid": "1701",
+   "rurality": 0.022482,
+   "population": 739070,
+   "income": 72126,
+   "age": 0.178322,
+   "military": 0.000803
+  },
+  {
+   "slug": "il-02",
+   "geoid": "1702",
+   "rurality": 0.153157,
+   "population": 741903,
+   "income": 64069,
+   "age": 0.17635,
+   "military": 0.000649
+  },
+  {
+   "slug": "il-03",
+   "geoid": "1703",
+   "rurality": 0.001822,
+   "population": 739089,
+   "income": 89418,
+   "age": 0.13584,
+   "military": 0.000275
+  },
+  {
+   "slug": "il-04",
+   "geoid": "1704",
+   "rurality": 0.0,
+   "population": 729553,
+   "income": 76070,
+   "age": 0.136791,
+   "military": 0.000568
+  },
+  {
+   "slug": "il-05",
+   "geoid": "1705",
+   "rurality": 0.004348,
+   "population": 751913,
+   "income": 114909,
+   "age": 0.158885,
+   "military": 6.1e-05
+  },
+  {
+   "slug": "il-06",
+   "geoid": "1706",
+   "rurality": 0.000442,
+   "population": 747742,
+   "income": 99892,
+   "age": 0.19578,
+   "military": 0.000231
+  },
+  {
+   "slug": "il-07",
+   "geoid": "1707",
+   "rurality": 0.0,
+   "population": 745901,
+   "income": 83384,
+   "age": 0.133154,
+   "military": 0.000285
+  },
+  {
+   "slug": "il-08",
+   "geoid": "1708",
+   "rurality": 0.003458,
+   "population": 745094,
+   "income": 99790,
+   "age": 0.160295,
+   "military": 0.000535
+  },
+  {
+   "slug": "il-09",
+   "geoid": "1709",
+   "rurality": 0.003801,
+   "population": 745371,
+   "income": 93036,
+   "age": 0.18325,
+   "military": 0.000258
+  },
+  {
+   "slug": "il-10",
+   "geoid": "1710",
+   "rurality": 0.032526,
+   "population": 753313,
+   "income": 108099,
+   "age": 0.165577,
+   "military": 0.019582
+  },
+  {
+   "slug": "il-11",
+   "geoid": "1711",
+   "rurality": 0.05701,
+   "population": 755630,
+   "income": 109379,
+   "age": 0.159909,
+   "military": 0.00086
+  },
+  {
+   "slug": "il-12",
+   "geoid": "1712",
+   "rurality": 0.603647,
+   "population": 747185,
+   "income": 68462,
+   "age": 0.198726,
+   "military": 0.005554
+  },
+  {
+   "slug": "il-13",
+   "geoid": "1713",
+   "rurality": 0.098952,
+   "population": 747333,
+   "income": 63780,
+   "age": 0.171533,
+   "military": 0.003137
+  },
+  {
+   "slug": "il-14",
+   "geoid": "1714",
+   "rurality": 0.092845,
+   "population": 763708,
+   "income": 95292,
+   "age": 0.135931,
+   "military": 0.000661
+  },
+  {
+   "slug": "il-15",
+   "geoid": "1715",
+   "rurality": 0.551427,
+   "population": 746854,
+   "income": 73875,
+   "age": 0.209654,
+   "military": 0.001029
+  },
+  {
+   "slug": "il-16",
+   "geoid": "1716",
+   "rurality": 0.410334,
+   "population": 749578,
+   "income": 84735,
+   "age": 0.198531,
+   "military": 0.000657
+  },
+  {
+   "slug": "il-17",
+   "geoid": "1717",
+   "rurality": 0.186079,
+   "population": 745561,
+   "income": 59540,
+   "age": 0.18877,
+   "military": 0.001154
+  },
+  {
+   "slug": "in-01",
+   "geoid": "1801",
+   "rurality": 0.106277,
+   "population": 757599,
+   "income": 73973,
+   "age": 0.181394,
+   "military": 0.000738
+  },
+  {
+   "slug": "in-02",
+   "geoid": "1802",
+   "rurality": 0.338516,
+   "population": 752418,
+   "income": 68673,
+   "age": 0.173103,
+   "military": 0.00048
+  },
+  {
+   "slug": "in-03",
+   "geoid": "1803",
+   "rurality": 0.392811,
+   "population": 763068,
+   "income": 70671,
+   "age": 0.169635,
+   "military": 0.000437
+  },
+  {
+   "slug": "in-04",
+   "geoid": "1804",
+   "rurality": 0.376695,
+   "population": 772229,
+   "income": 78620,
+   "age": 0.157776,
+   "military": 0.001084
+  },
+  {
+   "slug": "in-05",
+   "geoid": "1805",
+   "rurality": 0.176645,
+   "population": 773354,
+   "income": 81850,
+   "age": 0.165284,
+   "military": 0.001726
+  },
+  {
+   "slug": "in-06",
+   "geoid": "1806",
+   "rurality": 0.237589,
+   "population": 764011,
+   "income": 76942,
+   "age": 0.162159,
+   "military": 0.001482
+  },
+  {
+   "slug": "in-07",
+   "geoid": "1807",
+   "rurality": 0.002683,
+   "population": 752908,
+   "income": 64538,
+   "age": 0.132969,
+   "military": 0.000941
+  },
+  {
+   "slug": "in-08",
+   "geoid": "1808",
+   "rurality": 0.469629,
+   "population": 755663,
+   "income": 65376,
+   "age": 0.188626,
+   "military": 0.00076
+  },
+  {
+   "slug": "in-09",
+   "geoid": "1809",
+   "rurality": 0.493291,
+   "population": 759823,
+   "income": 71686,
+   "age": 0.176763,
+   "military": 0.000647
+  },
+  {
+   "slug": "ks-01",
+   "geoid": "2001",
+   "rurality": 0.422303,
+   "population": 731778,
+   "income": 66776,
+   "age": 0.1723,
+   "military": 0.012596
+  },
+  {
+   "slug": "ks-02",
+   "geoid": "2002",
+   "rurality": 0.375046,
+   "population": 732336,
+   "income": 66310,
+   "age": 0.177636,
+   "military": 0.01511
+  },
+  {
+   "slug": "ks-03",
+   "geoid": "2003",
+   "rurality": 0.103149,
+   "population": 744776,
+   "income": 102146,
+   "age": 0.159458,
+   "military": 0.001515
+  },
+  {
+   "slug": "ks-04",
+   "geoid": "2004",
+   "rurality": 0.20754,
+   "population": 738308,
+   "income": 69077,
+   "age": 0.169169,
+   "military": 0.006983
+  },
+  {
+   "slug": "ky-01",
+   "geoid": "2101",
+   "rurality": 0.599739,
+   "population": 753701,
+   "income": 58044,
+   "age": 0.187757,
+   "military": 0.011827
+  },
+  {
+   "slug": "ky-02",
+   "geoid": "2102",
+   "rurality": 0.484266,
+   "population": 765760,
+   "income": 66621,
+   "age": 0.168726,
+   "military": 0.007676
+  },
+  {
+   "slug": "ky-03",
+   "geoid": "2103",
+   "rurality": 0.007779,
+   "population": 748507,
+   "income": 68334,
+   "age": 0.170383,
+   "military": 0.001783
+  },
+  {
+   "slug": "ky-04",
+   "geoid": "2104",
+   "rurality": 0.364965,
+   "population": 762085,
+   "income": 81247,
+   "age": 0.165667,
+   "military": 0.000864
+  },
+  {
+   "slug": "ky-05",
+   "geoid": "2105",
+   "rurality": 0.748713,
+   "population": 743207,
+   "income": 45836,
+   "age": 0.187876,
+   "military": 0.000362
+  },
+  {
+   "slug": "ky-06",
+   "geoid": "2106",
+   "rurality": 0.272631,
+   "population": 761564,
+   "income": 68899,
+   "age": 0.158284,
+   "military": 0.00085
+  },
+  {
+   "slug": "la-01",
+   "geoid": "2201",
+   "rurality": 0.152372,
+   "population": 770703,
+   "income": 76062,
+   "age": 0.184376,
+   "military": 0.005342
+  },
+  {
+   "slug": "la-02",
+   "geoid": "2202",
+   "rurality": 0.047288,
+   "population": 753484,
+   "income": 51480,
+   "age": 0.163055,
+   "military": 0.003277
+  },
+  {
+   "slug": "la-03",
+   "geoid": "2203",
+   "rurality": 0.302694,
+   "population": 767673,
+   "income": 59113,
+   "age": 0.160392,
+   "military": 0.001742
+  },
+  {
+   "slug": "la-04",
+   "geoid": "2204",
+   "rurality": 0.440275,
+   "population": 762229,
+   "income": 54340,
+   "age": 0.176407,
+   "military": 0.01741
+  },
+  {
+   "slug": "la-05",
+   "geoid": "2205",
+   "rurality": 0.563434,
+   "population": 767416,
+   "income": 50395,
+   "age": 0.169836,
+   "military": 0.00146
+  },
+  {
+   "slug": "la-06",
+   "geoid": "2206",
+   "rurality": 0.201407,
+   "population": 790455,
+   "income": 76055,
+   "age": 0.151204,
+   "military": 0.001313
+  },
+  {
+   "slug": "ma-01",
+   "geoid": "2501",
+   "rurality": 0.21824,
+   "population": 778048,
+   "income": 75670,
+   "age": 0.200012,
+   "military": 0.001315
+  },
+  {
+   "slug": "ma-02",
+   "geoid": "2502",
+   "rurality": 0.183879,
+   "population": 786880,
+   "income": 97625,
+   "age": 0.170973,
+   "military": 0.000633
+  },
+  {
+   "slug": "ma-03",
+   "geoid": "2503",
+   "rurality": 0.110623,
+   "population": 785650,
+   "income": 99840,
+   "age": 0.157401,
+   "military": 0.000666
+  },
+  {
+   "slug": "ma-04",
+   "geoid": "2504",
+   "rurality": 0.084733,
+   "population": 787028,
+   "income": 116480,
+   "age": 0.173445,
+   "military": 0.000696
+  },
+  {
+   "slug": "ma-05",
+   "geoid": "2505",
+   "rurality": 0.006501,
+   "population": 778720,
+   "income": 131286,
+   "age": 0.168304,
+   "military": 0.001879
+  },
+  {
+   "slug": "ma-06",
+   "geoid": "2506",
+   "rurality": 0.051925,
+   "population": 784589,
+   "income": 118634,
+   "age": 0.198909,
+   "military": 0.000343
+  },
+  {
+   "slug": "ma-07",
+   "geoid": "2507",
+   "rurality": 0.000658,
+   "population": 774698,
+   "income": 92575,
+   "age": 0.121653,
+   "military": 0.000672
+  },
+  {
+   "slug": "ma-08",
+   "geoid": "2508",
+   "rurality": 0.005986,
+   "population": 780353,
+   "income": 119051,
+   "age": 0.17296,
+   "military": 0.000806
+  },
+  {
+   "slug": "ma-09",
+   "geoid": "2509",
+   "rurality": 0.122271,
+   "population": 788089,
+   "income": 100840,
+   "age": 0.243137,
+   "military": 0.002056
+  },
+  {
+   "slug": "md-01",
+   "geoid": "2401",
+   "rurality": 0.390958,
+   "population": 781699,
+   "income": 95060,
+   "age": 0.195872,
+   "military": 0.003197
+  },
+  {
+   "slug": "md-02",
+   "geoid": "2402",
+   "rurality": 0.126035,
+   "population": 770475,
+   "income": 99752,
+   "age": 0.183989,
+   "military": 0.001773
+  },
+  {
+   "slug": "md-03",
+   "geoid": "2403",
+   "rurality": 0.075679,
+   "population": 780819,
+   "income": 133000,
+   "age": 0.161571,
+   "military": 0.018395
+  },
+  {
+   "slug": "md-04",
+   "geoid": "2404",
+   "rurality": 0.009847,
+   "population": 759209,
+   "income": 92250,
+   "age": 0.141784,
+   "military": 0.003863
+  },
+  {
+   "slug": "md-05",
+   "geoid": "2405",
+   "rurality": 0.287599,
+   "population": 791717,
+   "income": 131555,
+   "age": 0.15043,
+   "military": 0.021918
+  },
+  {
+   "slug": "md-06",
+   "geoid": "2406",
+   "rurality": 0.237344,
+   "population": 796022,
+   "income": 102389,
+   "age": 0.159656,
+   "military": 0.004416
+  },
+  {
+   "slug": "md-07",
+   "geoid": "2407",
+   "rurality": 0.000566,
+   "population": 754351,
+   "income": 64387,
+   "age": 0.154988,
+   "military": 0.001408
+  },
+  {
+   "slug": "md-08",
+   "geoid": "2408",
+   "rurality": 0.019911,
+   "population": 771719,
+   "income": 138264,
+   "age": 0.183959,
+   "military": 0.004722
+  },
+  {
+   "slug": "me-01",
+   "geoid": "2301",
+   "rurality": 0.495657,
+   "population": 695717,
+   "income": 88211,
+   "age": 0.220814,
+   "military": 0.002576
+  },
+  {
+   "slug": "me-02",
+   "geoid": "2302",
+   "rurality": 0.731699,
+   "population": 692100,
+   "income": 64625,
+   "age": 0.226551,
+   "military": 0.001075
+  },
+  {
+   "slug": "mi-01",
+   "geoid": "2601",
+   "rurality": 0.656089,
+   "population": 782904,
+   "income": 64900,
+   "age": 0.256143,
+   "military": 0.001475
+  },
+  {
+   "slug": "mi-02",
+   "geoid": "2602",
+   "rurality": 0.743889,
+   "population": 784240,
+   "income": 68336,
+   "age": 0.195754,
+   "military": 0.000633
+  },
+  {
+   "slug": "mi-03",
+   "geoid": "2603",
+   "rurality": 0.097547,
+   "population": 779498,
+   "income": 78364,
+   "age": 0.154755,
+   "military": 0.000525
+  },
+  {
+   "slug": "mi-04",
+   "geoid": "2604",
+   "rurality": 0.304011,
+   "population": 779453,
+   "income": 74759,
+   "age": 0.173278,
+   "military": 0.001037
+  },
+  {
+   "slug": "mi-05",
+   "geoid": "2605",
+   "rurality": 0.531251,
+   "population": 773330,
+   "income": 70612,
+   "age": 0.202416,
+   "military": 0.000514
+  },
+  {
+   "slug": "mi-06",
+   "geoid": "2606",
+   "rurality": 0.103406,
+   "population": 771300,
+   "income": 96835,
+   "age": 0.172853,
+   "military": 0.000462
+  },
+  {
+   "slug": "mi-07",
+   "geoid": "2607",
+   "rurality": 0.312437,
+   "population": 778542,
+   "income": 81105,
+   "age": 0.176589,
+   "military": 0.000938
+  },
+  {
+   "slug": "mi-08",
+   "geoid": "2608",
+   "rurality": 0.250781,
+   "population": 770152,
+   "income": 63343,
+   "age": 0.197247,
+   "military": 0.00042
+  },
+  {
+   "slug": "mi-09",
+   "geoid": "2609",
+   "rurality": 0.445977,
+   "population": 779315,
+   "income": 85584,
+   "age": 0.191845,
+   "military": 0.000841
+  },
+  {
+   "slug": "mi-10",
+   "geoid": "2610",
+   "rurality": 8e-06,
+   "population": 770947,
+   "income": 76421,
+   "age": 0.187136,
+   "military": 0.001143
+  },
+  {
+   "slug": "mi-11",
+   "geoid": "2611",
+   "rurality": 0.003476,
+   "population": 776368,
+   "income": 93682,
+   "age": 0.183287,
+   "military": 0.000356
+  },
+  {
+   "slug": "mi-12",
+   "geoid": "2612",
+   "rurality": 0.0,
+   "population": 761534,
+   "income": 59620,
+   "age": 0.171807,
+   "military": 0.00018
+  },
+  {
+   "slug": "mi-13",
+   "geoid": "2613",
+   "rurality": 0.00017,
+   "population": 770180,
+   "income": 50884,
+   "age": 0.156271,
+   "military": 0.000207
+  },
+  {
+   "slug": "mn-01",
+   "geoid": "2701",
+   "rurality": 0.422195,
+   "population": 715913,
+   "income": 79753,
+   "age": 0.188636,
+   "military": 0.000411
+  },
+  {
+   "slug": "mn-02",
+   "geoid": "2702",
+   "rurality": 0.129605,
+   "population": 730141,
+   "income": 109048,
+   "age": 0.151253,
+   "military": 0.001177
+  },
+  {
+   "slug": "mn-03",
+   "geoid": "2703",
+   "rurality": 0.041749,
+   "population": 708306,
+   "income": 110913,
+   "age": 0.177488,
+   "military": 0.000593
+  },
+  {
+   "slug": "mn-04",
+   "geoid": "2704",
+   "rurality": 0.024477,
+   "population": 705580,
+   "income": 89899,
+   "age": 0.160716,
+   "military": 0.00049
+  },
+  {
+   "slug": "mn-05",
+   "geoid": "2705",
+   "rurality": 0.0,
+   "population": 707080,
+   "income": 84494,
+   "age": 0.135871,
+   "military": 0.00094
+  },
+  {
+   "slug": "mn-06",
+   "geoid": "2706",
+   "rurality": 0.31348,
+   "population": 734126,
+   "income": 104560,
+   "age": 0.141851,
+   "military": 0.001131
+  },
+  {
+   "slug": "mn-07",
+   "geoid": "2707",
+   "rurality": 0.681382,
+   "population": 716320,
+   "income": 74357,
+   "age": 0.211165,
+   "military": 0.001154
+  },
+  {
+   "slug": "mn-08",
+   "geoid": "2708",
+   "rurality": 0.636815,
+   "population": 721979,
+   "income": 75438,
+   "age": 0.216514,
+   "military": 0.001094
+  },
+  {
+   "slug": "mo-01",
+   "geoid": "2901",
+   "rurality": 0.003585,
+   "population": 753032,
+   "income": 61248,
+   "age": 0.162218,
+   "military": 0.001648
+  },
+  {
+   "slug": "mo-02",
+   "geoid": "2902",
+   "rurality": 0.126572,
+   "population": 770585,
+   "income": 102214,
+   "age": 0.19954,
+   "military": 0.000785
+  },
+  {
+   "slug": "mo-03",
+   "geoid": "2903",
+   "rurality": 0.352065,
+   "population": 780407,
+   "income": 82798,
+   "age": 0.177654,
+   "military": 0.00101
+  },
+  {
+   "slug": "mo-04",
+   "geoid": "2904",
+   "rurality": 0.532659,
+   "population": 782586,
+   "income": 67295,
+   "age": 0.180845,
+   "military": 0.02247
+  },
+  {
+   "slug": "mo-05",
+   "geoid": "2905",
+   "rurality": 0.012526,
+   "population": 772280,
+   "income": 68139,
+   "age": 0.159075,
+   "military": 0.001528
+  },
+  {
+   "slug": "mo-06",
+   "geoid": "2906",
+   "rurality": 0.490423,
+   "population": 775290,
+   "income": 73902,
+   "age": 0.180279,
+   "military": 0.002587
+  },
+  {
+   "slug": "mo-07",
+   "geoid": "2907",
+   "rurality": 0.374962,
+   "population": 785143,
+   "income": 63559,
+   "age": 0.182003,
+   "military": 0.001195
+  },
+  {
+   "slug": "mo-08",
+   "geoid": "2908",
+   "rurality": 0.549809,
+   "population": 772491,
+   "income": 60135,
+   "age": 0.189176,
+   "military": 0.001035
+  },
+  {
+   "slug": "ms-01",
+   "geoid": "2801",
+   "rurality": 0.598111,
+   "population": 747228,
+   "income": 62711,
+   "age": 0.164598,
+   "military": 0.003311
+  },
+  {
+   "slug": "ms-02",
+   "geoid": "2802",
+   "rurality": 0.52523,
+   "population": 713539,
+   "income": 44585,
+   "age": 0.178444,
+   "military": 0.001378
+  },
+  {
+   "slug": "ms-03",
+   "geoid": "2803",
+   "rurality": 0.584986,
+   "population": 736625,
+   "income": 60142,
+   "age": 0.173948,
+   "military": 0.003221
+  },
+  {
+   "slug": "ms-04",
+   "geoid": "2804",
+   "rurality": 0.440054,
+   "population": 749387,
+   "income": 60417,
+   "age": 0.169987,
+   "military": 0.014495
+  },
+  {
+   "slug": "mt-01",
+   "geoid": "3001",
+   "rurality": 0.493647,
+   "population": 564853,
+   "income": 73545,
+   "age": 0.200009,
+   "military": 0.000749
+  },
+  {
+   "slug": "mt-02",
+   "geoid": "3002",
+   "rurality": 0.437982,
+   "population": 552022,
+   "income": 71399,
+   "age": 0.202342,
+   "military": 0.0079
+  },
+  {
+   "slug": "nc-01",
+   "geoid": "3701",
+   "rurality": 0.561532,
+   "population": 750512,
+   "income": 61170,
+   "age": 0.227907,
+   "military": 0.012605
+  },
+  {
+   "slug": "nc-02",
+   "geoid": "3702",
+   "rurality": 0.023763,
+   "population": 766876,
+   "income": 93400,
+   "age": 0.131358,
+   "military": 0.000728
+  },
+  {
+   "slug": "nc-03",
+   "geoid": "3703",
+   "rurality": 0.484262,
+   "population": 758377,
+   "income": 59159,
+   "age": 0.154292,
+   "military": 0.072819
+  },
+  {
+   "slug": "nc-04",
+   "geoid": "3704",
+   "rurality": 0.12384,
+   "population": 770131,
+   "income": 103236,
+   "age": 0.142424,
+   "military": 0.001606
+  },
+  {
+   "slug": "nc-05",
+   "geoid": "3705",
+   "rurality": 0.468294,
+   "population": 752597,
+   "income": 59394,
+   "age": 0.19338,
+   "military": 0.000805
+  },
+  {
+   "slug": "nc-06",
+   "geoid": "3706",
+   "rurality": 0.259132,
+   "population": 768579,
+   "income": 69359,
+   "age": 0.170069,
+   "military": 0.001933
+  },
+  {
+   "slug": "nc-07",
+   "geoid": "3707",
+   "rurality": 0.348368,
+   "population": 777821,
+   "income": 69762,
+   "age": 0.208297,
+   "military": 0.015537
+  },
+  {
+   "slug": "nc-08",
+   "geoid": "3708",
+   "rurality": 0.37406,
+   "population": 765396,
+   "income": 81170,
+   "age": 0.161176,
+   "military": 0.001328
+  },
+  {
+   "slug": "nc-09",
+   "geoid": "3709",
+   "rurality": 0.369356,
+   "population": 766227,
+   "income": 67366,
+   "age": 0.172102,
+   "military": 0.053121
+  },
+  {
+   "slug": "nc-10",
+   "geoid": "3710",
+   "rurality": 0.315113,
+   "population": 765922,
+   "income": 70005,
+   "age": 0.177524,
+   "military": 0.000902
+  },
+  {
+   "slug": "nc-11",
+   "geoid": "3711",
+   "rurality": 0.507057,
+   "population": 758467,
+   "income": 65662,
+   "age": 0.241724,
+   "military": 0.000912
+  },
+  {
+   "slug": "nc-12",
+   "geoid": "3712",
+   "rurality": 0.000806,
+   "population": 770172,
+   "income": 76148,
+   "age": 0.105788,
+   "military": 0.002117
+  },
+  {
+   "slug": "nc-13",
+   "geoid": "3713",
+   "rurality": 0.546876,
+   "population": 791369,
+   "income": 82471,
+   "age": 0.15399,
+   "military": 0.009169
+  },
+  {
+   "slug": "nc-14",
+   "geoid": "3714",
+   "rurality": 0.277322,
+   "population": 767959,
+   "income": 75697,
+   "age": 0.170503,
+   "military": 0.000963
+  },
+  {
+   "slug": "nd-00",
+   "geoid": "3800",
+   "rurality": 0.390332,
+   "population": 784841,
+   "income": 76864,
+   "age": 0.165453,
+   "military": 0.012216
+  },
+  {
+   "slug": "ne-01",
+   "geoid": "3101",
+   "rurality": 0.183236,
+   "population": 662243,
+   "income": 79233,
+   "age": 0.158395,
+   "military": 0.008632
+  },
+  {
+   "slug": "ne-02",
+   "geoid": "3102",
+   "rurality": 0.060592,
+   "population": 664466,
+   "income": 84528,
+   "age": 0.139639,
+   "military": 0.003085
+  },
+  {
+   "slug": "ne-03",
+   "geoid": "3103",
+   "rurality": 0.566013,
+   "population": 651998,
+   "income": 68834,
+   "age": 0.204177,
+   "military": 0.000687
+  },
+  {
+   "slug": "nh-01",
+   "geoid": "3301",
+   "rurality": 0.316756,
+   "population": 698267,
+   "income": 100939,
+   "age": 0.198234,
+   "military": 0.001801
+  },
+  {
+   "slug": "nh-02",
+   "geoid": "3302",
+   "rurality": 0.516779,
+   "population": 696601,
+   "income": 97322,
+   "age": 0.204583,
+   "military": 0.00113
+  },
+  {
+   "slug": "nj-01",
+   "geoid": "3401",
+   "rurality": 0.018117,
+   "population": 778387,
+   "income": 91199,
+   "age": 0.167734,
+   "military": 0.001478
+  },
+  {
+   "slug": "nj-02",
+   "geoid": "3402",
+   "rurality": 0.210645,
+   "population": 784154,
+   "income": 86073,
+   "age": 0.208079,
+   "military": 0.002903
+  },
+  {
+   "slug": "nj-03",
+   "geoid": "3403",
+   "rurality": 0.091583,
+   "population": 783567,
+   "income": 116981,
+   "age": 0.183075,
+   "military": 0.00825
+  },
+  {
+   "slug": "nj-04",
+   "geoid": "3404",
+   "rurality": 0.038978,
+   "population": 788804,
+   "income": 99138,
+   "age": 0.213318,
+   "military": 0.000897
+  },
+  {
+   "slug": "nj-05",
+   "geoid": "3405",
+   "rurality": 0.080406,
+   "population": 778849,
+   "income": 132942,
+   "age": 0.192542,
+   "military": 0.000489
+  },
+  {
+   "slug": "nj-06",
+   "geoid": "3406",
+   "rurality": 0.000894,
+   "population": 779921,
+   "income": 105576,
+   "age": 0.155349,
+   "military": 0.00051
+  },
+  {
+   "slug": "nj-07",
+   "geoid": "3407",
+   "rurality": 0.241641,
+   "population": 783788,
+   "income": 136322,
+   "age": 0.184047,
+   "military": 0.000251
+  },
+  {
+   "slug": "nj-08",
+   "geoid": "3408",
+   "rurality": 0.0,
+   "population": 764261,
+   "income": 85004,
+   "age": 0.118377,
+   "military": 0.000944
+  },
+  {
+   "slug": "nj-09",
+   "geoid": "3409",
+   "rurality": 9.1e-05,
+   "population": 767672,
+   "income": 89003,
+   "age": 0.156154,
+   "military": 0.000478
+  },
+  {
+   "slug": "nj-10",
+   "geoid": "3410",
+   "rurality": 0.0,
+   "population": 776217,
+   "income": 72958,
+   "age": 0.142503,
+   "military": 0.000359
+  },
+  {
+   "slug": "nj-11",
+   "geoid": "3411",
+   "rurality": 0.023273,
+   "population": 779782,
+   "income": 138858,
+   "age": 0.1758,
+   "military": 0.000535
+  },
+  {
+   "slug": "nj-12",
+   "geoid": "3412",
+   "rurality": 0.042231,
+   "population": 778407,
+   "income": 114292,
+   "age": 0.163017,
+   "military": 0.00082
+  },
+  {
+   "slug": "nm-01",
+   "geoid": "3501",
+   "rurality": 0.119894,
+   "population": 710877,
+   "income": 71296,
+   "age": 0.205361,
+   "military": 0.006349
+  },
+  {
+   "slug": "nm-02",
+   "geoid": "3502",
+   "rurality": 0.266605,
+   "population": 707811,
+   "income": 58198,
+   "age": 0.173655,
+   "military": 0.012282
+  },
+  {
+   "slug": "nm-03",
+   "geoid": "3503",
+   "rurality": 0.377085,
+   "population": 701557,
+   "income": 62942,
+   "age": 0.198647,
+   "military": 0.008518
+  },
+  {
+   "slug": "nv-01",
+   "geoid": "3201",
+   "rurality": 0.002054,
+   "population": 772220,
+   "income": 70033,
+   "age": 0.166934,
+   "military": 0.002418
+  },
+  {
+   "slug": "nv-02",
+   "geoid": "3202",
+   "rurality": 0.167768,
+   "population": 790415,
+   "income": 85607,
+   "age": 0.190888,
+   "military": 0.00391
+  },
+  {
+   "slug": "nv-03",
+   "geoid": "3203",
+   "rurality": 0.011992,
+   "population": 808584,
+   "income": 84518,
+   "age": 0.169429,
+   "military": 0.002569
+  },
+  {
+   "slug": "nv-04",
+   "geoid": "3204",
+   "rurality": 0.054102,
+   "population": 813393,
+   "income": 74614,
+   "age": 0.152446,
+   "military": 0.012779
+  },
+  {
+   "slug": "ny-01",
+   "geoid": "3601",
+   "rurality": 0.035017,
+   "population": 778392,
+   "income": 133888,
+   "age": 0.201686,
+   "military": 0.000664
+  },
+  {
+   "slug": "ny-02",
+   "geoid": "3602",
+   "rurality": 0.001355,
+   "population": 784419,
+   "income": 128227,
+   "age": 0.155037,
+   "military": 0.000686
+  },
+  {
+   "slug": "ny-03",
+   "geoid": "3603",
+   "rurality": 0.009489,
+   "population": 770239,
+   "income": 140079,
+   "age": 0.215675,
+   "military": 0.00061
+  },
+  {
+   "slug": "ny-04",
+   "geoid": "3604",
+   "rurality": 0.000422,
+   "population": 773351,
+   "income": 140496,
+   "age": 0.176884,
+   "military": 0.000528
+  },
+  {
+   "slug": "ny-05",
+   "geoid": "3605",
+   "rurality": 9.5e-05,
+   "population": 789392,
+   "income": 87621,
+   "age": 0.172884,
+   "military": 0.000686
+  },
+  {
+   "slug": "ny-06",
+   "geoid": "3606",
+   "rurality": 0.0,
+   "population": 733612,
+   "income": 80453,
+   "age": 0.197254,
+   "military": 0.000293
+  },
+  {
+   "slug": "ny-07",
+   "geoid": "3607",
+   "rurality": 0.0,
+   "population": 754702,
+   "income": 89518,
+   "age": 0.114369,
+   "military": 0.000401
+  },
+  {
+   "slug": "ny-08",
+   "geoid": "3608",
+   "rurality": 0.0,
+   "population": 758232,
+   "income": 66973,
+   "age": 0.177529,
+   "military": 0.000474
+  },
+  {
+   "slug": "ny-09",
+   "geoid": "3609",
+   "rurality": 0.0,
+   "population": 737748,
+   "income": 75741,
+   "age": 0.164243,
+   "military": 0.000418
+  },
+  {
+   "slug": "ny-10",
+   "geoid": "3610",
+   "rurality": 0.0,
+   "population": 733149,
+   "income": 116922,
+   "age": 0.147013,
+   "military": 0.000239
+  },
+  {
+   "slug": "ny-11",
+   "geoid": "3611",
+   "rurality": 0.0,
+   "population": 752849,
+   "income": 90912,
+   "age": 0.1781,
+   "military": 0.00106
+  },
+  {
+   "slug": "ny-12",
+   "geoid": "3612",
+   "rurality": 0.0,
+   "population": 720580,
+   "income": 147275,
+   "age": 0.207324,
+   "military": 0.000106
+  },
+  {
+   "slug": "ny-13",
+   "geoid": "3613",
+   "rurality": 0.0,
+   "population": 777949,
+   "income": 53578,
+   "age": 0.148902,
+   "military": 0.000558
+  },
+  {
+   "slug": "ny-14",
+   "geoid": "3614",
+   "rurality": 1e-06,
+   "population": 719585,
+   "income": 67480,
+   "age": 0.146392,
+   "military": 0.000496
+  },
+  {
+   "slug": "ny-15",
+   "geoid": "3615",
+   "rurality": 0.0,
+   "population": 749540,
+   "income": 47135,
+   "age": 0.139241,
+   "military": 0.000841
+  },
+  {
+   "slug": "ny-16",
+   "geoid": "3616",
+   "rurality": 2.2e-05,
+   "population": 776341,
+   "income": 104110,
+   "age": 0.180376,
+   "military": 0.000515
+  },
+  {
+   "slug": "ny-17",
+   "geoid": "3617",
+   "rurality": 0.127935,
+   "population": 777764,
+   "income": 126002,
+   "age": 0.176282,
+   "military": 0.000658
+  },
+  {
+   "slug": "ny-18",
+   "geoid": "3618",
+   "rurality": 0.306408,
+   "population": 786123,
+   "income": 94534,
+   "age": 0.171777,
+   "military": 0.00559
+  },
+  {
+   "slug": "ny-19",
+   "geoid": "3619",
+   "rurality": 0.59035,
+   "population": 774956,
+   "income": 73290,
+   "age": 0.210633,
+   "military": 0.000429
+  },
+  {
+   "slug": "ny-20",
+   "geoid": "3620",
+   "rurality": 0.131064,
+   "population": 782203,
+   "income": 86915,
+   "age": 0.18412,
+   "military": 0.001354
+  },
+  {
+   "slug": "ny-21",
+   "geoid": "3621",
+   "rurality": 0.621255,
+   "population": 770950,
+   "income": 71126,
+   "age": 0.203667,
+   "military": 0.013603
+  },
+  {
+   "slug": "ny-22",
+   "geoid": "3622",
+   "rurality": 0.230187,
+   "population": 767437,
+   "income": 73932,
+   "age": 0.190527,
+   "military": 0.001795
+  },
+  {
+   "slug": "ny-23",
+   "geoid": "3623",
+   "rurality": 0.457128,
+   "population": 769552,
+   "income": 72963,
+   "age": 0.215657,
+   "military": 0.000555
+  },
+  {
+   "slug": "ny-24",
+   "geoid": "3624",
+   "rurality": 0.657095,
+   "population": 771029,
+   "income": 72794,
+   "age": 0.203241,
+   "military": 0.003749
+  },
+  {
+   "slug": "ny-25",
+   "geoid": "3625",
+   "rurality": 0.08729,
+   "population": 771499,
+   "income": 77127,
+   "age": 0.188475,
+   "military": 0.000323
+  },
+  {
+   "slug": "ny-26",
+   "geoid": "3626",
+   "rurality": 0.008949,
+   "population": 773290,
+   "income": 65476,
+   "age": 0.182584,
+   "military": 0.00074
+  },
+  {
+   "slug": "oh-01",
+   "geoid": "3901",
+   "rurality": 0.1113,
+   "population": 795307,
+   "income": 80275,
+   "age": 0.154543,
+   "military": 0.001102
+  },
+  {
+   "slug": "oh-02",
+   "geoid": "3902",
+   "rurality": 0.563666,
+   "population": 783716,
+   "income": 64819,
+   "age": 0.187934,
+   "military": 0.000654
+  },
+  {
+   "slug": "oh-03",
+   "geoid": "3903",
+   "rurality": 0.002862,
+   "population": 789561,
+   "income": 71938,
+   "age": 0.132964,
+   "military": 0.000886
+  },
+  {
+   "slug": "oh-04",
+   "geoid": "3904",
+   "rurality": 0.427086,
+   "population": 793256,
+   "income": 72216,
+   "age": 0.184449,
+   "military": 0.000944
+  },
+  {
+   "slug": "oh-05",
+   "geoid": "3905",
+   "rurality": 0.307169,
+   "population": 789615,
+   "income": 68736,
+   "age": 0.193213,
+   "military": 0.000968
+  },
+  {
+   "slug": "oh-06",
+   "geoid": "3906",
+   "rurality": 0.42722,
+   "population": 780601,
+   "income": 61612,
+   "age": 0.209684,
+   "military": 0.000317
+  },
+  {
+   "slug": "oh-07",
+   "geoid": "3907",
+   "rurality": 0.161062,
+   "population": 781242,
+   "income": 86283,
+   "age": 0.214255,
+   "military": 0.000376
+  },
+  {
+   "slug": "oh-08",
+   "geoid": "3908",
+   "rurality": 0.142456,
+   "population": 787130,
+   "income": 79851,
+   "age": 0.178987,
+   "military": 0.001429
+  },
+  {
+   "slug": "oh-09",
+   "geoid": "3909",
+   "rurality": 0.277515,
+   "population": 781070,
+   "income": 68764,
+   "age": 0.192116,
+   "military": 0.000856
+  },
+  {
+   "slug": "oh-10",
+   "geoid": "3910",
+   "rurality": 0.093631,
+   "population": 788430,
+   "income": 70534,
+   "age": 0.183856,
+   "military": 0.008413
+  },
+  {
+   "slug": "oh-11",
+   "geoid": "3911",
+   "rurality": 0.003793,
+   "population": 773471,
+   "income": 53531,
+   "age": 0.178157,
+   "military": 0.000814
+  },
+  {
+   "slug": "oh-12",
+   "geoid": "3912",
+   "rurality": 0.452997,
+   "population": 802865,
+   "income": 84703,
+   "age": 0.175608,
+   "military": 0.001389
+  },
+  {
+   "slug": "oh-13",
+   "geoid": "3913",
+   "rurality": 0.037303,
+   "population": 782984,
+   "income": 70035,
+   "age": 0.192508,
+   "military": 0.000857
+  },
+  {
+   "slug": "oh-14",
+   "geoid": "3914",
+   "rurality": 0.342861,
+   "population": 784988,
+   "income": 72601,
+   "age": 0.217597,
+   "military": 0.000777
+  },
+  {
+   "slug": "oh-15",
+   "geoid": "3915",
+   "rurality": 0.206468,
+   "population": 796058,
+   "income": 78372,
+   "age": 0.143485,
+   "military": 0.001062
+  },
+  {
+   "slug": "ok-01",
+   "geoid": "4001",
+   "rurality": 0.089473,
+   "population": 810141,
+   "income": 71244,
+   "age": 0.153651,
+   "military": 0.001762
+  },
+  {
+   "slug": "ok-02",
+   "geoid": "4002",
+   "rurality": 0.677632,
+   "population": 804211,
+   "income": 55805,
+   "age": 0.19205,
+   "military": 0.001045
+  },
+  {
+   "slug": "ok-03",
+   "geoid": "4003",
+   "rurality": 0.4057,
+   "population": 797747,
+   "income": 59177,
+   "age": 0.152608,
+   "military": 0.006241
+  },
+  {
+   "slug": "ok-04",
+   "geoid": "4004",
+   "rurality": 0.358619,
+   "population": 804420,
+   "income": 67690,
+   "age": 0.15941,
+   "military": 0.022107
+  },
+  {
+   "slug": "ok-05",
+   "geoid": "4005",
+   "rurality": 0.237478,
+   "population": 812115,
+   "income": 74742,
+   "age": 0.158652,
+   "military": 0.004453
+  },
+  {
+   "slug": "or-01",
+   "geoid": "4101",
+   "rurality": 0.12642,
+   "population": 707409,
+   "income": 98341,
+   "age": 0.159419,
+   "military": 0.001616
+  },
+  {
+   "slug": "or-02",
+   "geoid": "4102",
+   "rurality": 0.412214,
+   "population": 708628,
+   "income": 67287,
+   "age": 0.230352,
+   "military": 0.001893
+  },
+  {
+   "slug": "or-03",
+   "geoid": "4103",
+   "rurality": 0.066425,
+   "population": 699522,
+   "income": 89679,
+   "age": 0.149303,
+   "military": 0.000568
+  },
+  {
+   "slug": "or-04",
+   "geoid": "4104",
+   "rurality": 0.248128,
+   "population": 710076,
+   "income": 68931,
+   "age": 0.231129,
+   "military": 0.000878
+  },
+  {
+   "slug": "or-05",
+   "geoid": "4105",
+   "rurality": 0.205579,
+   "population": 714757,
+   "income": 93777,
+   "age": 0.198729,
+   "military": 0.000564
+  },
+  {
+   "slug": "or-06",
+   "geoid": "4106",
+   "rurality": 0.111244,
+   "population": 713900,
+   "income": 88328,
+   "age": 0.174031,
+   "military": 0.00114
+  },
+  {
+   "slug": "pa-01",
+   "geoid": "4201",
+   "rurality": 0.09774,
+   "population": 767214,
+   "income": 114753,
+   "age": 0.203979,
+   "military": 0.000744
+  },
+  {
+   "slug": "pa-02",
+   "geoid": "4202",
+   "rurality": 0.0,
+   "population": 746372,
+   "income": 60317,
+   "age": 0.146754,
+   "military": 0.000307
+  },
+  {
+   "slug": "pa-03",
+   "geoid": "4203",
+   "rurality": 0.0,
+   "population": 762012,
+   "income": 64760,
+   "age": 0.146942,
+   "military": 0.001033
+  },
+  {
+   "slug": "pa-04",
+   "geoid": "4204",
+   "rurality": 0.101279,
+   "population": 775364,
+   "income": 111427,
+   "age": 0.195746,
+   "military": 0.000935
+  },
+  {
+   "slug": "pa-05",
+   "geoid": "4205",
+   "rurality": 0.005927,
+   "population": 765973,
+   "income": 87595,
+   "age": 0.168148,
+   "military": 0.000709
+  },
+  {
+   "slug": "pa-06",
+   "geoid": "4206",
+   "rurality": 0.166754,
+   "population": 779406,
+   "income": 107573,
+   "age": 0.172169,
+   "military": 0.000412
+  },
+  {
+   "slug": "pa-07",
+   "geoid": "4207",
+   "rurality": 0.183661,
+   "population": 775456,
+   "income": 82775,
+   "age": 0.19299,
+   "military": 0.000345
+  },
+  {
+   "slug": "pa-08",
+   "geoid": "4208",
+   "rurality": 0.334256,
+   "population": 768766,
+   "income": 68836,
+   "age": 0.205357,
+   "military": 0.000558
+  },
+  {
+   "slug": "pa-09",
+   "geoid": "4209",
+   "rurality": 0.492689,
+   "population": 765372,
+   "income": 69971,
+   "age": 0.214505,
+   "military": 0.001366
+  },
+  {
+   "slug": "pa-10",
+   "geoid": "4210",
+   "rurality": 0.162596,
+   "population": 779693,
+   "income": 82637,
+   "age": 0.185098,
+   "military": 0.002393
+  },
+  {
+   "slug": "pa-11",
+   "geoid": "4211",
+   "rurality": 0.317373,
+   "population": 772934,
+   "income": 87943,
+   "age": 0.196078,
+   "military": 0.000612
+  },
+  {
+   "slug": "pa-12",
+   "geoid": "4212",
+   "rurality": 0.030349,
+   "population": 761511,
+   "income": 71806,
+   "age": 0.197734,
+   "military": 0.000565
+  },
+  {
+   "slug": "pa-13",
+   "geoid": "4213",
+   "rurality": 0.555626,
+   "population": 765327,
+   "income": 69398,
+   "age": 0.216544,
+   "military": 0.000795
+  },
+  {
+   "slug": "pa-14",
+   "geoid": "4214",
+   "rurality": 0.445902,
+   "population": 757396,
+   "income": 67786,
+   "age": 0.230044,
+   "military": 0.00056
+  },
+  {
+   "slug": "pa-15",
+   "geoid": "4215",
+   "rurality": 0.616422,
+   "population": 758800,
+   "income": 65772,
+   "age": 0.209604,
+   "military": 0.00068
+  },
+  {
+   "slug": "pa-16",
+   "geoid": "4216",
+   "rurality": 0.398606,
+   "population": 762590,
+   "income": 67967,
+   "age": 0.213466,
+   "military": 0.000884
+  },
+  {
+   "slug": "pa-17",
+   "geoid": "4217",
+   "rurality": 0.09366,
+   "population": 754452,
+   "income": 86530,
+   "age": 0.215775,
+   "military": 0.000994
+  },
+  {
+   "slug": "ri-01",
+   "geoid": "4401",
+   "rurality": 0.025524,
+   "population": 546766,
+   "income": 82895,
+   "age": 0.184975,
+   "military": 0.007066
+  },
+  {
+   "slug": "ri-02",
+   "geoid": "4402",
+   "rurality": 0.153284,
+   "population": 555035,
+   "income": 93360,
+   "age": 0.189345,
+   "military": 0.002363
+  },
+  {
+   "slug": "sc-01",
+   "geoid": "4501",
+   "rurality": 0.160675,
+   "population": 764903,
+   "income": 91372,
+   "age": 0.200675,
+   "military": 0.02797
+  },
+  {
+   "slug": "sc-02",
+   "geoid": "4502",
+   "rurality": 0.26763,
+   "population": 751729,
+   "income": 74447,
+   "age": 0.172475,
+   "military": 0.014598
+  },
+  {
+   "slug": "sc-03",
+   "geoid": "4503",
+   "rurality": 0.511418,
+   "population": 750575,
+   "income": 63236,
+   "age": 0.194448,
+   "military": 0.001001
+  },
+  {
+   "slug": "sc-04",
+   "geoid": "4504",
+   "rurality": 0.139015,
+   "population": 765897,
+   "income": 72690,
+   "age": 0.166233,
+   "military": 0.000929
+  },
+  {
+   "slug": "sc-05",
+   "geoid": "4505",
+   "rurality": 0.421144,
+   "population": 757707,
+   "income": 71702,
+   "age": 0.177755,
+   "military": 0.009027
+  },
+  {
+   "slug": "sc-06",
+   "geoid": "4506",
+   "rurality": 0.348655,
+   "population": 741841,
+   "income": 56355,
+   "age": 0.172287,
+   "military": 0.008436
+  },
+  {
+   "slug": "sc-07",
+   "geoid": "4507",
+   "rurality": 0.395101,
+   "population": 763573,
+   "income": 59607,
+   "age": 0.236373,
+   "military": 0.001574
+  },
+  {
+   "slug": "sd-00",
+   "geoid": "4600",
+   "rurality": 0.427804,
+   "population": 907428,
+   "income": 75087,
+   "age": 0.179971,
+   "military": 0.005753
+  },
+  {
+   "slug": "tn-01",
+   "geoid": "4701",
+   "rurality": 0.450415,
+   "population": 781674,
+   "income": 58079,
+   "age": 0.209904,
+   "military": 0.000845
+  },
+  {
+   "slug": "tn-02",
+   "geoid": "4702",
+   "rurality": 0.250752,
+   "population": 792972,
+   "income": 72557,
+   "age": 0.184891,
+   "military": 0.001212
+  },
+  {
+   "slug": "tn-03",
+   "geoid": "4703",
+   "rurality": 0.334107,
+   "population": 789214,
+   "income": 69736,
+   "age": 0.192845,
+   "military": 0.000883
+  },
+  {
+   "slug": "tn-04",
+   "geoid": "4704",
+   "rurality": 0.294064,
+   "population": 792164,
+   "income": 71958,
+   "age": 0.133001,
+   "military": 0.00134
+  },
+  {
+   "slug": "tn-05",
+   "geoid": "4705",
+   "rurality": 0.370928,
+   "population": 773746,
+   "income": 62514,
+   "age": 0.1637,
+   "military": 0.01249
+  },
+  {
+   "slug": "tn-06",
+   "geoid": "4706",
+   "rurality": 0.374697,
+   "population": 791269,
+   "income": 69406,
+   "age": 0.169969,
+   "military": 0.000746
+  },
+  {
+   "slug": "tn-07",
+   "geoid": "4707",
+   "rurality": 0.332109,
+   "population": 792931,
+   "income": 84807,
+   "age": 0.15512,
+   "military": 0.010371
+  },
+  {
+   "slug": "tn-08",
+   "geoid": "4708",
+   "rurality": 0.277,
+   "population": 766059,
+   "income": 73216,
+   "age": 0.168901,
+   "military": 0.002228
+  },
+  {
+   "slug": "tn-09",
+   "geoid": "4709",
+   "rurality": 0.354925,
+   "population": 786353,
+   "income": 67902,
+   "age": 0.157895,
+   "military": 0.000836
+  },
+  {
+   "slug": "tx-01",
+   "geoid": "4801",
+   "rurality": 0.443285,
+   "population": 780934,
+   "income": 65059,
+   "age": 0.178154,
+   "military": 0.000646
+  },
+  {
+   "slug": "tx-02",
+   "geoid": "4802",
+   "rurality": 0.066128,
+   "population": 817051,
+   "income": 98956,
+   "age": 0.124725,
+   "military": 0.001804
+  },
+  {
+   "slug": "tx-03",
+   "geoid": "4803",
+   "rurality": 0.200941,
+   "population": 834884,
+   "income": 105366,
+   "age": 0.122306,
+   "military": 0.000599
+  },
+  {
+   "slug": "tx-04",
+   "geoid": "4804",
+   "rurality": 0.201865,
+   "population": 822666,
+   "income": 106769,
+   "age": 0.143559,
+   "military": 0.000674
+  },
+  {
+   "slug": "tx-05",
+   "geoid": "4805",
+   "rurality": 0.285143,
+   "population": 798711,
+   "income": 75766,
+   "age": 0.136214,
+   "military": 0.000687
+  },
+  {
+   "slug": "tx-06",
+   "geoid": "4806",
+   "rurality": 0.188093,
+   "population": 798369,
+   "income": 86481,
+   "age": 0.132225,
+   "military": 0.001025
+  },
+  {
+   "slug": "tx-07",
+   "geoid": "4807",
+   "rurality": 2.9e-05,
+   "population": 793401,
+   "income": 79349,
+   "age": 0.113801,
+   "military": 0.000758
+  },
+  {
+   "slug": "tx-08",
+   "geoid": "4808",
+   "rurality": 0.209053,
+   "population": 813653,
+   "income": 80439,
+   "age": 0.123631,
+   "military": 0.000604
+  },
+  {
+   "slug": "tx-09",
+   "geoid": "4809",
+   "rurality": 0.11222,
+   "population": 770079,
+   "income": 63920,
+   "age": 0.115851,
+   "military": 0.000779
+  },
+  {
+   "slug": "tx-10",
+   "geoid": "4810",
+   "rurality": 0.351388,
+   "population": 796572,
+   "income": 82005,
+   "age": 0.153738,
+   "military": 0.000969
+  },
+  {
+   "slug": "tx-11",
+   "geoid": "4811",
+   "rurality": 0.181128,
+   "population": 782094,
+   "income": 83175,
+   "age": 0.135088,
+   "military": 0.006118
+  },
+  {
+   "slug": "tx-12",
+   "geoid": "4812",
+   "rurality": 0.115461,
+   "population": 800003,
+   "income": 81822,
+   "age": 0.127525,
+   "military": 0.003081
+  },
+  {
+   "slug": "tx-13",
+   "geoid": "4813",
+   "rurality": 0.257055,
+   "population": 782907,
+   "income": 68797,
+   "age": 0.152137,
+   "military": 0.009602
+  },
+  {
+   "slug": "tx-14",
+   "geoid": "4814",
+   "rurality": 0.106697,
+   "population": 794373,
+   "income": 87841,
+   "age": 0.141666,
+   "military": 0.002292
+  },
+  {
+   "slug": "tx-15",
+   "geoid": "4815",
+   "rurality": 0.2157,
+   "population": 789463,
+   "income": 57657,
+   "age": 0.129702,
+   "military": 0.001578
+  },
+  {
+   "slug": "tx-16",
+   "geoid": "4816",
+   "rurality": 0.010196,
+   "population": 774509,
+   "income": 59966,
+   "age": 0.136212,
+   "military": 0.028114
+  },
+  {
+   "slug": "tx-17",
+   "geoid": "4817",
+   "rurality": 0.279989,
+   "population": 791448,
+   "income": 81075,
+   "age": 0.14745,
+   "military": 0.001067
+  },
+  {
+   "slug": "tx-18",
+   "geoid": "4818",
+   "rurality": 0.002378,
+   "population": 772489,
+   "income": 63100,
+   "age": 0.125051,
+   "military": 0.000385
+  },
+  {
+   "slug": "tx-19",
+   "geoid": "4819",
+   "rurality": 0.298457,
+   "population": 773799,
+   "income": 64189,
+   "age": 0.143462,
+   "military": 0.00895
+  },
+  {
+   "slug": "tx-20",
+   "geoid": "4820",
+   "rurality": 0.000435,
+   "population": 784075,
+   "income": 57126,
+   "age": 0.122771,
+   "military": 0.012454
+  },
+  {
+   "slug": "tx-21",
+   "geoid": "4821",
+   "rurality": 0.285573,
+   "population": 813218,
+   "income": 84949,
+   "age": 0.179181,
+   "military": 0.010359
+  },
+  {
+   "slug": "tx-22",
+   "geoid": "4822",
+   "rurality": 0.133472,
+   "population": 840670,
+   "income": 109577,
+   "age": 0.129925,
+   "military": 0.000682
+  },
+  {
+   "slug": "tx-23",
+   "geoid": "4823",
+   "rurality": 0.223716,
+   "population": 776614,
+   "income": 85419,
+   "age": 0.12911,
+   "military": 0.024104
+  },
+  {
+   "slug": "tx-24",
+   "geoid": "4824",
+   "rurality": 0.00014,
+   "population": 765529,
+   "income": 111870,
+   "age": 0.142993,
+   "military": 0.000622
+  },
+  {
+   "slug": "tx-25",
+   "geoid": "4825",
+   "rurality": 0.241314,
+   "population": 815195,
+   "income": 73576,
+   "age": 0.143232,
+   "military": 0.001456
+  },
+  {
+   "slug": "tx-26",
+   "geoid": "4826",
+   "rurality": 0.169667,
+   "population": 826338,
+   "income": 111454,
+   "age": 0.123209,
+   "military": 0.000603
+  },
+  {
+   "slug": "tx-27",
+   "geoid": "4827",
+   "rurality": 0.401114,
+   "population": 812657,
+   "income": 80304,
+   "age": 0.157241,
+   "military": 0.002408
+  },
+  {
+   "slug": "tx-28",
+   "geoid": "4828",
+   "rurality": 0.177399,
+   "population": 772683,
+   "income": 53784,
+   "age": 0.123335,
+   "military": 0.000615
+  },
+  {
+   "slug": "tx-29",
+   "geoid": "4829",
+   "rurality": 5.5e-05,
+   "population": 789679,
+   "income": 58124,
+   "age": 0.09742,
+   "military": 0.00092
+  },
+  {
+   "slug": "tx-30",
+   "geoid": "4830",
+   "rurality": 0.009797,
+   "population": 783279,
+   "income": 68417,
+   "age": 0.117062,
+   "military": 0.001389
+  },
+  {
+   "slug": "tx-31",
+   "geoid": "4831",
+   "rurality": 0.207367,
+   "population": 839169,
+   "income": 85891,
+   "age": 0.141689,
+   "military": 0.049554
+  },
+  {
+   "slug": "tx-32",
+   "geoid": "4832",
+   "rurality": 0.184668,
+   "population": 792984,
+   "income": 84383,
+   "age": 0.145293,
+   "military": 0.000649
+  },
+  {
+   "slug": "tx-33",
+   "geoid": "4833",
+   "rurality": 0.002473,
+   "population": 766757,
+   "income": 73931,
+   "age": 0.095748,
+   "military": 0.001064
+  },
+  {
+   "slug": "tx-34",
+   "geoid": "4834",
+   "rurality": 0.142826,
+   "population": 773726,
+   "income": 61994,
+   "age": 0.147323,
+   "military": 0.004489
+  },
+  {
+   "slug": "tx-35",
+   "geoid": "4835",
+   "rurality": 0.225756,
+   "population": 799692,
+   "income": 74338,
+   "age": 0.143145,
+   "military": 0.009927
+  },
+  {
+   "slug": "tx-36",
+   "geoid": "4836",
+   "rurality": 0.218734,
+   "population": 772046,
+   "income": 76808,
+   "age": 0.151902,
+   "military": 0.002055
+  },
+  {
+   "slug": "tx-37",
+   "geoid": "4837",
+   "rurality": 0.012948,
+   "population": 776079,
+   "income": 87856,
+   "age": 0.097524,
+   "military": 0.000956
+  },
+  {
+   "slug": "tx-38",
+   "geoid": "4838",
+   "rurality": 0.023635,
+   "population": 800628,
+   "income": 107145,
+   "age": 0.132898,
+   "military": 0.000755
+  },
+  {
+   "slug": "ut-01",
+   "geoid": "4901",
+   "rurality": 0.004981,
+   "population": 822128,
+   "income": 89463,
+   "age": 0.12093,
+   "military": 0.001231
+  },
+  {
+   "slug": "ut-02",
+   "geoid": "4902",
+   "rurality": 0.070188,
+   "population": 844185,
+   "income": 96298,
+   "age": 0.114697,
+   "military": 0.007068
+  },
+  {
+   "slug": "ut-03",
+   "geoid": "4903",
+   "rurality": 0.225055,
+   "population": 852023,
+   "income": 84193,
+   "age": 0.143357,
+   "military": 0.000979
+  },
+  {
+   "slug": "ut-04",
+   "geoid": "4904",
+   "rurality": 0.10852,
+   "population": 873995,
+   "income": 114309,
+   "age": 0.096027,
+   "military": 0.001579
+  },
+  {
+   "slug": "va-01",
+   "geoid": "5101",
+   "rurality": 0.262194,
+   "population": 805636,
+   "income": 105188,
+   "age": 0.198765,
+   "military": 0.012136
+  },
+  {
+   "slug": "va-02",
+   "geoid": "5102",
+   "rurality": 0.163164,
+   "population": 788211,
+   "income": 93944,
+   "age": 0.165719,
+   "military": 0.048162
+  },
+  {
+   "slug": "va-03",
+   "geoid": "5103",
+   "rurality": 0.00151,
+   "population": 775739,
+   "income": 67983,
+   "age": 0.144775,
+   "military": 0.073902
+  },
+  {
+   "slug": "va-04",
+   "geoid": "5104",
+   "rurality": 0.163786,
+   "population": 795346,
+   "income": 70848,
+   "age": 0.159924,
+   "military": 0.012926
+  },
+  {
+   "slug": "va-05",
+   "geoid": "5105",
+   "rurality": 0.590205,
+   "population": 798687,
+   "income": 72018,
+   "age": 0.20753,
+   "military": 0.001815
+  },
+  {
+   "slug": "va-06",
+   "geoid": "5106",
+   "rurality": 0.391251,
+   "population": 790826,
+   "income": 72292,
+   "age": 0.200274,
+   "military": 0.00244
+  },
+  {
+   "slug": "va-07",
+   "geoid": "5107",
+   "rurality": 0.278784,
+   "population": 807225,
+   "income": 114169,
+   "age": 0.133002,
+   "military": 0.019811
+  },
+  {
+   "slug": "va-08",
+   "geoid": "5108",
+   "rurality": 0.002339,
+   "population": 776589,
+   "income": 131032,
+   "age": 0.139966,
+   "military": 0.020652
+  },
+  {
+   "slug": "va-09",
+   "geoid": "5109",
+   "rurality": 0.649882,
+   "population": 779815,
+   "income": 58492,
+   "age": 0.220774,
+   "military": 0.001993
+  },
+  {
+   "slug": "va-10",
+   "geoid": "5110",
+   "rurality": 0.163974,
+   "population": 801858,
+   "income": 162948,
+   "age": 0.121418,
+   "military": 0.00387
+  },
+  {
+   "slug": "va-11",
+   "geoid": "5111",
+   "rurality": 0.00933,
+   "population": 785239,
+   "income": 161979,
+   "age": 0.144888,
+   "military": 0.009286
+  },
+  {
+   "slug": "vt-00",
+   "geoid": "5000",
+   "rurality": 0.648798,
+   "population": 647106,
+   "income": 81516,
+   "age": 0.214306,
+   "military": 0.001748
+  },
+  {
+   "slug": "wa-01",
+   "geoid": "5301",
+   "rurality": 0.03482,
+   "population": 783904,
+   "income": 135841,
+   "age": 0.134462,
+   "military": 0.002801
+  },
+  {
+   "slug": "wa-02",
+   "geoid": "5302",
+   "rurality": 0.247904,
+   "population": 781765,
+   "income": 90457,
+   "age": 0.199554,
+   "military": 0.015202
+  },
+  {
+   "slug": "wa-03",
+   "geoid": "5303",
+   "rurality": 0.272519,
+   "population": 788815,
+   "income": 90913,
+   "age": 0.183313,
+   "military": 0.002527
+  },
+  {
+   "slug": "wa-04",
+   "geoid": "5304",
+   "rurality": 0.284101,
+   "population": 782138,
+   "income": 77415,
+   "age": 0.153443,
+   "military": 0.001641
+  },
+  {
+   "slug": "wa-05",
+   "geoid": "5305",
+   "rurality": 0.258951,
+   "population": 787506,
+   "income": 75205,
+   "age": 0.183991,
+   "military": 0.006038
+  },
+  {
+   "slug": "wa-06",
+   "geoid": "5306",
+   "rurality": 0.236739,
+   "population": 782191,
+   "income": 91037,
+   "age": 0.219599,
+   "military": 0.024298
+  },
+  {
+   "slug": "wa-07",
+   "geoid": "5307",
+   "rurality": 0.014602,
+   "population": 779780,
+   "income": 125253,
+   "age": 0.137315,
+   "military": 0.001247
+  },
+  {
+   "slug": "wa-08",
+   "geoid": "5308",
+   "rurality": 0.258875,
+   "population": 779633,
+   "income": 127193,
+   "age": 0.149857,
+   "military": 0.002222
+  },
+  {
+   "slug": "wa-09",
+   "geoid": "5309",
+   "rurality": 0.000142,
+   "population": 773747,
+   "income": 100470,
+   "age": 0.144003,
+   "military": 0.001199
+  },
+  {
+   "slug": "wa-10",
+   "geoid": "5310",
+   "rurality": 0.053658,
+   "population": 776638,
+   "income": 94307,
+   "age": 0.156018,
+   "military": 0.044104
+  },
+  {
+   "slug": "wi-01",
+   "geoid": "5501",
+   "rurality": 0.143591,
+   "population": 733942,
+   "income": 79962,
+   "age": 0.179407,
+   "military": 0.000832
+  },
+  {
+   "slug": "wi-02",
+   "geoid": "5502",
+   "rurality": 0.245429,
+   "population": 748516,
+   "income": 88054,
+   "age": 0.162367,
+   "military": 0.000816
+  },
+  {
+   "slug": "wi-03",
+   "geoid": "5503",
+   "rurality": 0.514214,
+   "population": 739628,
+   "income": 72472,
+   "age": 0.192733,
+   "military": 0.001501
+  },
+  {
+   "slug": "wi-04",
+   "geoid": "5504",
+   "rurality": 0.000318,
+   "population": 725794,
+   "income": 60245,
+   "age": 0.134446,
+   "military": 0.000589
+  },
+  {
+   "slug": "wi-05",
+   "geoid": "5505",
+   "rurality": 0.252429,
+   "population": 742806,
+   "income": 96127,
+   "age": 0.200821,
+   "military": 0.000744
+  },
+  {
+   "slug": "wi-06",
+   "geoid": "5506",
+   "rurality": 0.370431,
+   "population": 738594,
+   "income": 75968,
+   "age": 0.200642,
+   "military": 0.000699
+  },
+  {
+   "slug": "wi-07",
+   "geoid": "5507",
+   "rurality": 0.715317,
+   "population": 743146,
+   "income": 73016,
+   "age": 0.223571,
+   "military": 0.000686
+  },
+  {
+   "slug": "wi-08",
+   "geoid": "5508",
+   "rurality": 0.391619,
+   "population": 742445,
+   "income": 79470,
+   "age": 0.187479,
+   "military": 0.000495
+  },
+  {
+   "slug": "wv-01",
+   "geoid": "5401",
+   "rurality": 0.585949,
+   "population": 877069,
+   "income": 54694,
+   "age": 0.222443,
+   "military": 0.002252
+  },
+  {
+   "slug": "wv-02",
+   "geoid": "5402",
+   "rurality": 0.521149,
+   "population": 901304,
+   "income": 65299,
+   "age": 0.198594,
+   "military": 0.001689
+  },
+  {
+   "slug": "wy-00",
+   "geoid": "5600",
+   "rurality": 0.379823,
+   "population": 582397,
+   "income": 76381,
+   "age": 0.185204,
+   "military": 0.008187
+  }
+ ]
+}

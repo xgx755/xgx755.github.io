@@ -1,0 +1,10 @@
+USAspending award ID,USAspending award page,Recipient (as published),Federal fiscal year,"Award obligation in the FY, current dollars",Share of the award placed in this district (0 to 1),"Dollars placed in this district, current dollars","How the location was matched (ZIP code, county or district)",Place-of-performance ZIP code,Place-of-performance county FIPS,Federal assistance type code,"Type (competitive, formula, other or contracts)",Source,Data as of (YYYY-MM-DD)
+ASST_AGG_FA23186416 54175_418,https://www.usaspending.gov/award/ASST_AGG_FA23186416 54175_418,MULTIPLE RECIPIENTS,2016,50400.0,0.215072,10839.65,ZIP code,28036,37119,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_FT24880816 58317_418,https://www.usaspending.gov/award/ASST_AGG_FT24880816 58317_418,MULTIPLE RECIPIENTS,2016,6000.0,0.215072,1290.43,ZIP code,28036,37119,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_59740_418,https://www.usaspending.gov/award/ASST_AGG_59740_418,MULTIPLE RECIPIENTS,2017,50400.0,0.32819,16540.78,county,,37081,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_88313_418,https://www.usaspending.gov/award/ASST_AGG_88313_418,MULTIPLE RECIPIENTS,2017,6000.0,0.282932,1697.59,county,,37067,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_111836_418,https://www.usaspending.gov/award/ASST_AGG_111836_418,MULTIPLE RECIPIENTS,2018,33600.0,0.282932,9506.52,county,,37067,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_113731_418,https://www.usaspending.gov/award/ASST_AGG_113731_418,MULTIPLE RECIPIENTS,2019,6000.0,0.32819,1969.14,county,,37081,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_114923_418,https://www.usaspending.gov/award/ASST_AGG_114923_418,MULTIPLE RECIPIENTS,2020,60000.0,0.282932,16975.93,county,,37067,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_117261_418,https://www.usaspending.gov/award/ASST_AGG_117261_418,MULTIPLE RECIPIENTS,2021,60000.0,0.282932,16975.93,county,,37067,04,competitive,USAspending.gov,2026-12-06
+ASST_AGG_118538_418,https://www.usaspending.gov/award/ASST_AGG_118538_418,MULTIPLE RECIPIENTS,2022,6000.0,0.32819,1969.14,county,,37081,04,competitive,USAspending.gov,2026-12-06

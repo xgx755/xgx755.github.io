@@ -1,0 +1,11 @@
+USAspending award ID,USAspending award page,Recipient (as published),Federal fiscal year,"Award obligation in the FY, current dollars",Share of the award placed in this district (0 to 1),"Dollars placed in this district, current dollars","How the location was matched (ZIP code, county or district)",Place-of-performance ZIP code,Place-of-performance county FIPS,Federal assistance type code,"Type (competitive, formula, other or contracts)",Source,Data as of (YYYY-MM-DD)
+ASST_NON_00406715_068,https://www.usaspending.gov/award/ASST_NON_00406715_068,COUNTY OF FORSYTH,2016,423733.0,1.0,423733.0,ZIP code within district,27101,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406715_068,https://www.usaspending.gov/award/ASST_NON_00406715_068,COUNTY OF FORSYTH,2017,357719.0,0.835708,298948.62,ZIP code within district; county,27101,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406715_068,https://www.usaspending.gov/award/ASST_NON_00406715_068,COUNTY OF FORSYTH,2018,361554.0,0.717068,259258.76,county,,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406715_068,https://www.usaspending.gov/award/ASST_NON_00406715_068,COUNTY OF FORSYTH,2019,0.0,0.717068,0.0,county,,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406720_068,https://www.usaspending.gov/award/ASST_NON_00406720_068,COUNTY OF FORSYTH,2020,702678.0,1.0,702678.0,ZIP code within district,27101,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406720_068,https://www.usaspending.gov/award/ASST_NON_00406720_068,COUNTY OF FORSYTH,2021,367774.0,0.807077,296821.98,ZIP code within district; county,27101,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406720_068,https://www.usaspending.gov/award/ASST_NON_00406720_068,COUNTY OF FORSYTH,2022,316811.0,0.717068,227174.99,county,,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406720_068,https://www.usaspending.gov/award/ASST_NON_00406720_068,COUNTY OF FORSYTH,2023,557729.0,0.717068,399929.55,county,,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406720_068,https://www.usaspending.gov/award/ASST_NON_00406720_068,COUNTY OF FORSYTH,2024,389305.0,0.717068,279158.11,county,,37067,03,formula,USAspending.gov,2026-12-06
+ASST_NON_00406725_068,https://www.usaspending.gov/award/ASST_NON_00406725_068,COUNTY OF FORSYTH,2025,342672.0,0.717068,245719.08,county,,37067,03,formula,USAspending.gov,2026-12-06

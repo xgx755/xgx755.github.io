@@ -1,0 +1,34 @@
+USAspending award ID,USAspending award page,Recipient (as published),Federal fiscal year,"Award obligation in the FY, current dollars",Share of the award placed in this district (0 to 1),"Dollars placed in this district, current dollars","How the location was matched (ZIP code, county or district)",Place-of-performance ZIP code,Place-of-performance county FIPS,Federal assistance type code,"Type (competitive, formula, other or contracts)",Source,Data as of (YYYY-MM-DD)
+ASST_NON_P18AP00388_014,https://www.usaspending.gov/award/ASST_NON_P18AP00388_014,"LIVINGSTONE COLLEGE, INC.",2018,500000.0,1.0,500000.0,ZIP code within district,28144,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P17AP00068_014,https://www.usaspending.gov/award/ASST_NON_P17AP00068_014,SIT-IN MOVEMENT INC,2019,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00424_014,https://www.usaspending.gov/award/ASST_NON_P20AP00424_014,SALISBURY CITY OF NORTH CARO,2020,543185.0,1.0,543185.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00136_014,https://www.usaspending.gov/award/ASST_NON_P20AP00136_014,"LIVINGSTONE COLLEGE, INC.",2020,500000.0,1.0,500000.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00186_014,https://www.usaspending.gov/award/ASST_NON_P20AP00186_014,"LIVINGSTONE COLLEGE, INC.",2020,500000.0,1.0,500000.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00187_014,https://www.usaspending.gov/award/ASST_NON_P20AP00187_014,NORTH CAROLINA AGRICULTURAL AND TECHNICAL STATE UNIVERSITY,2020,500000.0,0.32819,164095.07,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00189_014,https://www.usaspending.gov/award/ASST_NON_P20AP00189_014,BENNETT COLLEGE,2020,460000.0,0.32819,150967.47,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00188_014,https://www.usaspending.gov/award/ASST_NON_P20AP00188_014,NORTH CAROLINA AGRICULTURAL AND TECHNICAL STATE UNIVERSITY,2020,266068.0,0.32819,87320.9,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P18AP00388_014,https://www.usaspending.gov/award/ASST_NON_P18AP00388_014,"LIVINGSTONE COLLEGE, INC.",2020,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P17AP00068_014,https://www.usaspending.gov/award/ASST_NON_P17AP00068_014,SIT-IN MOVEMENT INC,2020,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11652_014,https://www.usaspending.gov/award/ASST_NON_P21AP11652_014,"LIVINGSTONE COLLEGE, INC.",2021,500000.0,1.0,500000.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11740_014,https://www.usaspending.gov/award/ASST_NON_P21AP11740_014,CITY OF GREENSBORO,2021,40000.0,0.32819,13127.61,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P18AP00388_014,https://www.usaspending.gov/award/ASST_NON_P18AP00388_014,"LIVINGSTONE COLLEGE, INC.",2021,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P18AP00388_014,https://www.usaspending.gov/award/ASST_NON_P18AP00388_014,"LIVINGSTONE COLLEGE, INC.",2022,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11740_014,https://www.usaspending.gov/award/ASST_NON_P21AP11740_014,CITY OF GREENSBORO,2022,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00189_014,https://www.usaspending.gov/award/ASST_NON_P20AP00189_014,BENNETT COLLEGE,2023,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00136_014,https://www.usaspending.gov/award/ASST_NON_P20AP00136_014,"LIVINGSTONE COLLEGE, INC.",2023,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11740_014,https://www.usaspending.gov/award/ASST_NON_P21AP11740_014,CITY OF GREENSBORO,2023,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P17AP00068_014,https://www.usaspending.gov/award/ASST_NON_P17AP00068_014,SIT-IN MOVEMENT INC,2023,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00186_014,https://www.usaspending.gov/award/ASST_NON_P20AP00186_014,"LIVINGSTONE COLLEGE, INC.",2023,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P24AP00200_014,https://www.usaspending.gov/award/ASST_NON_P24AP00200_014,CITY OF LEXINGTON,2024,26000.0,1.0,26000.0,county within district,,37057,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P24AP00755_014,https://www.usaspending.gov/award/ASST_NON_P24AP00755_014,CITY OF GREENSBORO,2024,75000.0,0.32819,24614.26,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11740_014,https://www.usaspending.gov/award/ASST_NON_P21AP11740_014,CITY OF GREENSBORO,2024,0.0,0.32819,0.0,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11652_014,https://www.usaspending.gov/award/ASST_NON_P21AP11652_014,"LIVINGSTONE COLLEGE, INC.",2024,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P18AP00388_014,https://www.usaspending.gov/award/ASST_NON_P18AP00388_014,"LIVINGSTONE COLLEGE, INC.",2024,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00187_014,https://www.usaspending.gov/award/ASST_NON_P20AP00187_014,NORTH CAROLINA AGRICULTURAL AND TECHNICAL STATE UNIVERSITY,2025,-342820.0,0.32819,-112510.15,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00188_014,https://www.usaspending.gov/award/ASST_NON_P20AP00188_014,NORTH CAROLINA AGRICULTURAL AND TECHNICAL STATE UNIVERSITY,2025,-238568.0,0.32819,-78295.67,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00424_014,https://www.usaspending.gov/award/ASST_NON_P20AP00424_014,SALISBURY CITY OF NORTH CARO,2025,-6701.72,1.0,-6701.72,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00189_014,https://www.usaspending.gov/award/ASST_NON_P20AP00189_014,BENNETT COLLEGE,2025,-1967.86,0.32819,-645.83,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11740_014,https://www.usaspending.gov/award/ASST_NON_P21AP11740_014,CITY OF GREENSBORO,2025,-812.0,0.32819,-266.49,county,,37081,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00186_014,https://www.usaspending.gov/award/ASST_NON_P20AP00186_014,"LIVINGSTONE COLLEGE, INC.",2025,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P21AP11652_014,https://www.usaspending.gov/award/ASST_NON_P21AP11652_014,"LIVINGSTONE COLLEGE, INC.",2025,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
+ASST_NON_P20AP00136_014,https://www.usaspending.gov/award/ASST_NON_P20AP00136_014,"LIVINGSTONE COLLEGE, INC.",2025,0.0,1.0,0.0,county within district,,37159,04,formula,USAspending.gov,2026-12-06
