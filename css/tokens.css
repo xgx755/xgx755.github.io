@@ -24,7 +24,6 @@ html { font-size: 16px; scroll-behavior: smooth; }
   --sans:  'Inter', system-ui, sans-serif;
   --sans-condensed: 'Archivo Narrow', system-ui, sans-serif;
   --serif: 'Source Serif 4', Georgia, serif;
-  --mono:  'JetBrains Mono', ui-monospace, monospace;
 
   /* Layout */
   --max-w:    660px;   /* activated for long-form prose — OD-2 */

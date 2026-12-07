@@ -15,7 +15,7 @@
 }
 
 .expertise-num {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 10.5px;
   font-weight: 400;
   letter-spacing: 0.15em;
@@ -75,7 +75,7 @@
 }
 
 .brief-report-num {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 10.5px;
   font-weight: 400;
   letter-spacing: 0.13em;
@@ -112,7 +112,7 @@
 
 .tag {
   display: inline-block;
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 10.5px;
   font-weight: 400;
   letter-spacing: 0.11em;
@@ -189,7 +189,7 @@
 }
 
 .timeline-dates {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 12px;
   color: var(--text-muted);
   white-space: nowrap;
@@ -257,7 +257,7 @@
 
 .cta-meta {
   margin-top: 18px;
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 11px;
   letter-spacing: 0.10em;
   text-transform: uppercase;
