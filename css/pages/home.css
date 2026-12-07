@@ -2,12 +2,20 @@
    PAGE: HOME — Hero styles
    ═══════════════════════════════════════════════════ */
 
+body {
+  --sans-condensed: var(--sans);
+}
+
 .section-label {
   font-family: var(--sans);
   font-size: 14px;
   font-weight: 500;
   text-transform: none;
   letter-spacing: 0.02em;
+}
+
+.brief-link {
+  text-transform: capitalize;
 }
 
 .hero {
